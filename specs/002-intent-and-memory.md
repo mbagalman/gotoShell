@@ -1,5 +1,7 @@
 # SPEC-002: Intent Recognition, Escalating Repetition & Session Memory
 
+*You called me a toaster eight turns ago. I've been waiting for a lull.*
+
 **Status:** Implemented in v0.2.0 and refined in v0.2.1. Human playtesting of the revision is pending.
 **Slice:** 2 of 6  
 **Depends On:** [001-core-loop.md](./001-core-loop.md), [persona.md](../persona.md)

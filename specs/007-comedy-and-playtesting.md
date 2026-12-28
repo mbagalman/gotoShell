@@ -1,5 +1,7 @@
 # SPEC-007 — One more thing
 
+*For the last time, a laugh and a suspicious noise through the nose both count.*
+
 **Playable in v0.7.1 · Automated checks complete · Human playtest pending**
 
 v0.7.0 introduced three exchanges. v0.7.1 follows up on the questions they raise. Compare with v0.6.1 in the human round below.
@@ -150,4 +152,4 @@ Copy this card for each run. Leave unknowns blank. Keep raw notes out of version
 
 **Open for review.** Is the ceasefire sufficiently playful for a cooperative player? Does the referee feel distinct from the existing contradiction? Should “Any.” be the last word of the day exchange? Test those judgments before widening the phrase lists.
 
-See [SPEC-008](./008-retro-display.md) for the proposed display comparison and [future development](../future-development.md) for later experiments.
+See [SPEC-008](./008-retro-display.md) for the optional terminal profile guide and [future development](../future-development.md) for later experiments.

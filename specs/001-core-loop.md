@@ -1,5 +1,7 @@
 # SPEC-001: Core Conversational Loop & Persona
 
+*You type something. I reply. We've allocated a surprising amount of engineering time to your half.*
+
 **Status:** Implemented in v0.1.1. SPEC-002 and SPEC-003 extend it, and [SPEC-004](./004-personality-and-scoring.md) replaces its scoring.  
 **Slice:** 1 of 6  
 **Depends On:** [persona.md](../persona.md)

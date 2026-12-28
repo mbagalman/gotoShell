@@ -1,5 +1,7 @@
 # SPEC-005 — Things the terminal hoped you wouldn't find
 
+*If you're going to read ahead, at least look surprised.*
+
 **Implemented · v0.5.1 · Slice 5 of 6**
 
 Human playtesting is still pending. It builds on the [voice guide](../persona.md), [conversation rules](./002-intent-and-memory.md), [fictional shell](./003-fake-powershell.md) and [scoring rules](./004-personality-and-scoring.md).

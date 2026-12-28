@@ -1,5 +1,7 @@
 # SPEC-006 — A little stage fright
 
+*That pause was deliberate. I had a perfectly good comeback before you finished typing.*
+
 **Implemented · v0.6.1 · Slice 6**
 
 v0.6.0 introduced optional terminal effects. v0.6.1 corrects glitch eligibility, adds diagnostic variations and keeps Windows console settings unchanged. The [v0.5.1 game rules](./005-discoveries-and-endings.md) still govern the conversation.

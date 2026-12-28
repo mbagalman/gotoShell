@@ -1,5 +1,7 @@
 # SPEC-002 Actual Engine Transcripts (v0.2.0)
 
+*Two transcripts. Same keyboard. I've narrowed down the problem.*
+
 > **Purpose:** Unedited, reproducible 20-turn transcripts generated directly by `gotoshell.engine.Engine` on **v0.2.0**. Compare Transcript 1 side-by-side against [specs/001-actual-transcript.md](./001-actual-transcript.md) (`seed=42`, identical inputs), and see Transcript 2 for an uncooperative player stress test (`seed=7`).
 
 ---

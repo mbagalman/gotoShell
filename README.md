@@ -13,6 +13,8 @@ A toaster? I have sixteen logical processors and you're comparing me to an appli
 
 ## Play
 
+*I see you've read the instructions. There goes my opening argument.*
+
 **gotoShell** runs offline on Python 3.11 or later. From the repository root, install the game in editable mode with the following commands.
 
 ```text
@@ -26,6 +28,8 @@ To play directly from the checkout in PowerShell, use these two lines.
 $env:PYTHONPATH = "src"
 python -m gotoshell --retro
 ```
+
+**Python API status.** The supported interface is the command line. Python imports, including `Engine`, `SessionMemory`, `SessionState` and `TurnResult`, are experimental and may change between releases.
 
 ### Pick your presentation
 
@@ -45,9 +49,11 @@ Retro mode keeps the same dialogue, scoring and endings. The startup joke varies
 
 ## Try a different approach
 
-Offer a truce. Ask how its day went. Ask who keeps score, then challenge the referee. If a joke falls flat, try “Another one” or tell it you've heard that one. The computer pays attention to the reply immediately after a question. A few things it remembers until you leave.
+Offer a truce. Ask how its day went. Ask who keeps score, then challenge the referee. If a joke falls flat, try “Another one” or tell it you've heard that one. The computer listens especially closely after it asks you a question. It can nurse a grudge until you close the game.
 
 ## Keep score
+
+*I appointed an independent referee. We share a keyboard for budgetary reasons.*
 
 Type `really exit` to see how many **buttons you pushed**, how many bonuses you earned and how often the computer lost its composure. Fresh topics earn a point. Catching the computer in a contradiction earns five. If you miss the punchline, you can try again. Each bonus pays out once.
 
@@ -71,6 +77,8 @@ Tab also completes commands, aliases and fictional filenames. Try `Get-C` or `ty
 
 ## Develop
 
+*Please run the tests. Last time somebody fixed my attitude, it took three commits to get it back.*
+
 ```text
 python -m pip install pytest ruff build
 python -m pytest
@@ -83,6 +91,7 @@ The release check builds a source archive and wheel in a temporary directory. It
 | Where | What |
 | :--- | :--- |
 | [persona.md](./persona.md) | Who the computer is and how it talks |
+| [Release notes](./CHANGELOG.md) | Changes and the occasional denial of responsibility |
 | [development-plan.md](./development-plan.md) | Roadmap and content rules |
 | [specs/](./specs) | One spec per feature, plus sample playthroughs |
 | v0.5.1 playthroughs | Tested [nostalgia](./specs/005-v0.5.1-nostalgia-playthrough.md) and [mutual respect](./specs/005-v0.5.1-respect-playthrough.md) routes with spoilers |
@@ -90,7 +99,7 @@ The release check builds a source archive and wheel in a temporary directory. It
 | [SPEC-006](./specs/006-terminal-presentation.md) | Retro presentation and accessibility rules |
 | [SPEC-007](./specs/007-comedy-and-playtesting.md) | Conversation changes and the pending human playtest |
 | v0.7.1 playthroughs | Tested [cooperative](./specs/007-v0.7.1-cooperative-playthrough.md) and [combative](./specs/007-v0.7.1-combative-playthrough.md) routes with spoilers |
-| [SPEC-008 draft](./specs/008-retro-display.md) | Proposed blue-and-white retro display and [offline palette preview](./docs/retro-palettes.html) |
+| [SPEC-008 guide](./specs/008-retro-display.md) | Optional blue-and-white terminal profile and [offline palette preview](./docs/retro-palettes.html) |
 | [Future development](./future-development.md) | Blue-and-white screen concept, other palettes, distribution and v1.0 goals |
 | [src/gotoshell/](./src/gotoshell) | `engine.py` (state), `intents.py` (matching), `moods.py` (temperament), `scoring.py` (awards), `discoveries.py` (secrets and endings), `responses.py` (jokes), `fake_shell.py` (the false exit), `shell_input.py` (Tab completion), `presentation.py` (terminal effects) |
 

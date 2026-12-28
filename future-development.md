@@ -2,11 +2,17 @@
 
 **Idea list for review · v0.7.1 baseline**
 
-The [retro display draft](./specs/008-retro-display.md) takes the blue-and-white idea into review. Keep its visual comparison separate from the [comedy playtest](./specs/007-comedy-and-playtesting.md). The current switches are in the [README](./README.md#pick-your-presentation).
+See the [review guide](./REVIEW.md) for the proposed order of work and the [character refactor](./docs/character-refactor.md) for what the two voices would share.
+
+*I found “second personality” in the budget. Am I training my replacement?*
+
+The [optional profile guide](./specs/008-retro-display.md) uses existing controls. Keep its visual comparison separate from the [comedy playtest](./specs/007-comedy-and-playtesting.md). The current switches are in the [README](./README.md#pick-your-presentation).
 
 ## Release plan
 
-Keep **gotoShell** free while we learn whether people replay it. Use `gotoshell` for the Python distribution, package and command. Before the first public package release, recheck registry availability, review potential naming conflicts and document licensing for code and dialogue.
+The [development roadmap](./development-plan.md#roadmap) sets priorities. These channel notes describe possible builds.
+
+Keep **gotoShell** free to play and its source public. One [draft license](./docs/gotoshell-license-draft.md) covers the engine and creative content. Follow the [release checklist](./development-plan.md#release-sequence) before publishing. Use `gotoshell` for the Python distribution, package and command. Recheck registry availability and review potential naming conflicts.
 
 | Channel | First release | Check before launch |
 | --- | --- | --- |
@@ -17,7 +23,7 @@ Keep **gotoShell** free while we learn whether people replay it. Use `gotoshell`
 
 ### Advertising experiment
 
-Start ad-free. If the website attracts repeat visits, test one clearly labeled static sponsor placement on the landing page. Choose the sponsor before play begins. Keep third-party scripts out of the game and offline builds ad-free.
+**Parked.** Keep sponsorship out of the engine contract, release checklist and current playtests. Start ad-free. If the website attracts repeat visits, test one clearly labeled static sponsor placement on the landing page. Choose the sponsor before play begins. Keep third-party scripts out of the game and offline builds ad-free.
 
 When the player mentions the disclosed sponsor by name or asks who sponsors the game, let the current character answer in its own voice. Match the name and approved aliases locally. A generic product mention such as “my keyboard broke” should get ordinary dialogue. Player input must never select or refresh an ad, trigger a tracking request or reach a sponsor. Support and real exit requests always take precedence.
 
@@ -29,66 +35,22 @@ The [comedy notebook](./docs/comedy-notebook.md) keeps the sponsor exchanges, al
 
 For a real campaign, agree on the jokes with the sponsor before release. Test the same prompts with sponsorship disabled or expired, with an unrelated brand, and alongside a request for help or an immediate exit. None should produce a sponsor line.
 
-Compare revenue per 1,000 visits, the fraction of visitors who start a game and voluntary replay rates against an ad-free baseline. Count aggregate events only, with no transcript or persistent player identifier. Drop the placement if fewer visitors play or replay and the revenue cannot justify the loss.
-
 ### Personality development
 
-1. Give the current computer a longer memory. If a player challenges its impartiality and later asks for the score, let it produce a signed ruling from itself. Store a flag, never the player's words. Test the callback once per session and verify that a new game resets it.
-2. Prototype a second voice, a corporate mainframe that demands paperwork for every emotion. Write ten exchanges, a running joke and two endings before generalizing the engine. Keep safety, exit handling and controls shared across voices.
-3. Give playtesters both voices in alternating order. See whether they can identify each machine from unlabeled lines, name a moment worth repeating and discover a different ending on their own.
+- Give the current computer a longer memory. If a player challenges its impartiality and later asks for the score, let it produce a signed ruling from itself. Store a flag, never the player's words. Test the callback once per session and verify that a new game resets it.
+- The home computer uses bureaucracy to win an argument, then breaks its own rules to keep you talking. The proposed mainframe obeys procedure even when it costs it the argument. Give it a reason to care about the player beyond filling forms. Include scenes without office jargon in the paper comparison.
+- Proposed selection after validation: keep the home computer as the no-flag default. Offer `--character mainframe` at startup only. This flag does not exist today. Prototype a fictional handover desk on the mainframe's first ordinary exit using the shared simulator, with a different directory and payoff. Test whether returning players notice. Preserve real exit, help and support. Drop the prank for that voice if it feels recycled.
+- Give playtesters both voices in alternating order. See whether they can identify each machine from unlabeled lines, name a moment worth repeating and discover a different ending on their own.
 
 | Player | Current computer | Corporate mainframe |
 | --- | --- | --- |
 | Did you miss me? | Your key was sticking. I noticed when it stopped. | Your absence was approved for three days. It has been four. |
 | Can we be friends? | I suppose I could stop clearing your chair. | You already listed me as your emergency contact. |
-| I quit. | Fine. Leave the cursor blinking. | Your resignation was received. Who should I put down as my next of kin? |
+| Would you bend the rules for me? | I already gave you a point for spelling. | I have to report that question. Would you like me to spell your name wrong? |
 
-## 1. Blue and white, like a home computer
+## 1. Optional display
 
-[Open the offline palette preview](./docs/retro-palettes.html) in a browser to compare the same exchange in five treatments. It is a static design study. The preview accepts no input.
-
-**First visual experiment.** Try a deep blue field with warm white lettering and a simple monospaced prompt. Aim for the feeling of waiting at a home computer in 1981. Keep the game's own title, dialogue, shell and exit controls. These are proposed colors, with no claim of historical color accuracy.
-
-```text
-gotoShell
-PERSONALITY TEST     FAILED
-A joke program. Expect insults.
-
-MEMORY TEST     PASSED
-SPEECH TEST     REFUSES TO COMMENT
-HUMILITY        DEVICE NOT FOUND
-READY
-
-Exit with really exit or Ctrl+C.
-
-> How was your day?
-I spent most of it waiting for a key.
-
-> Which one?
-Any.
-
->
-```
-
-The day exchange comes from SPEC-007. It is useful for judging whether short replies still feel deliberate with a lot of blue space around them.
-
-### What to prototype
-
-| Treatment | Background | Text | Purpose |
-| --- | --- | --- | --- |
-| Classic | Terminal default | Default body, cyan prompt and yellow READY | Current retro behavior on a capable terminal |
-| Blue and white | `#123B91` | `#F4F7FF` | First choice for an optional home-computer look |
-| Green | `#071710` | `#94F5AC` | Monochrome monitor |
-| Amber | `#211607` | `#FFD082` | Business terminal |
-| Plain | Terminal default | Terminal default | Existing accessible, instant baseline |
-
-Start with a **user-selected terminal color profile** for a continuous blue background, including line wrapping and typed input. Keep control of the profile with the player. The game must never change a system palette, replace a terminal profile, clear scrollback, or force full screen. A second experiment could style only game-owned spans. Compare the gaps between those spans with a full-field profile before promising an in-game palette option.
-
-Treat 40 columns as a design target for the vintage card. Compare 40-, 80- and 120-column windows for dialogue. Long comebacks should wrap naturally. Check that simulated paths, file listings, leave instructions, and support text remain easy to read. Avoid imitation scan lines, flashing, decorative cursor animation and mandatory custom fonts.
-
-If palettes ever become a CLI feature, make selection explicit and preserve `--plain`, `--no-color`, `NO_COLOR`, unknown-terminal fallback and redirected output. Keep timing independent. Use a reset after styled output and on interrupted writes. Test the same seeded game in each treatment. Identical content, score and exit behavior are mandatory.
-
-**Decision after testing.** Compare Classic and Blue with identical dialogue in alternating order. Ask which feels inviting on launch, which stays comfortable after twenty turns and whether either obscures the fake prompt. Ship one new treatment first if the blue field helps. Keep green and amber as alternatives until players have tried them.
+See the [profile guide](./specs/008-retro-display.md) and [offline palette study](./docs/retro-palettes.html). The game leaves terminal configuration alone.
 
 ## 2. Further ideas worth testing
 
@@ -108,7 +70,8 @@ Keep sound and speech experiments parked. Revisit audio only if players ask for 
 - The opening five exchanges earn a genuine reaction. A twentieth exchange can still surprise a returning player.
 - At least one hidden detail is discoverable without a walkthrough. Record what a player actually noticed.
 - The computer sounds consistent when challenged, complimented, ignored or caught cheating. A supportive response always takes precedence.
-- Plain and retro play survive real Windows terminal checks, redirection, narrow windows, interruptions and an accessibility review.
+- Record terminal, width, mode and outcome on Windows Terminal, a Windows console without color and a non-Windows terminal. Try plain, retro and redirected output, 40/80/120 columns, wrapping, scrollback, selection, prompt changes, support, Tab completion where available, EOF, Ctrl+C and real exit. Check that the original console settings survive.
+- Try enlarged text, keyboard-only navigation and a screen reader. Check that prompts, help and exit instructions make sense without color. Inspect cursor and selection contrast if using the optional profile.
 - Clean installation, automated tests, package contents, version numbers and documented commands agree. No player transcript is stored.
 - Players can name something they would like to try on a second launch.
 

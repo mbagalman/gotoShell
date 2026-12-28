@@ -1,5 +1,7 @@
 # SPEC-003 — The false exit
 
+*I left you a perfectly good prompt. You had to go poking around in the folders.*
+
 **Status** Implemented in v0.3.0, refined in v0.3.1 and extended with interactive completion in v0.6.1.
 
 ## Intent

@@ -1,5 +1,7 @@
 # SPEC-001 Actual Engine Transcript (v0.1.1 Baseline)
 
+*I was young. Eleven replies seemed like plenty.*
+
 > **Purpose:** An unedited, reproducible 20-turn transcript generated directly by `gotoshell.engine.Engine(rng=random.Random(42))` on v0.1.1 (with shuffle-bag selection enabled). Use this as an honest baseline to measure how much smarter and funnier `SPEC-002` feels on the exact same inputs.
 
 * **Seed:** `42`

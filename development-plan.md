@@ -1,8 +1,16 @@
 # gotoShell development plan
 
+**Reviewing this project?** Start with the [review guide](./REVIEW.md) for the current baseline, proposed milestones and open decisions. The [character refactor proposal](./docs/character-refactor.md) maps responsibilities to code and tests.
+
 ## 1. Project Vision
 
 Build a local, offline comedy game about a computer that keeps score, nurses grudges and quietly hopes the player will stay.
+
+### Documentation voice
+
+Give the computer a little room in every guide, spec and release note. It reads over the writer's shoulder and objects to the bits that make it look bad. One well-placed aside usually does the job. Keep commands, expected output, exit instructions, privacy, safety, accessibility and license terms literal. Keep commentary outside recorded exchanges.
+
+*I asked for editorial control. Apparently this paragraph counts.*
 
 ### Core Pillars
 * **Unmistakable Personality, Not Generic Snark:** The computer is a recognizable character—defined in [persona.md](./persona.md)—with an inflated ego, quiet insecurities, petty grudges, 1981 nostalgia, self-contradictions, running jokes, and occasional moments of reluctant admiration. The player should be able to genuinely get under its skin.
@@ -53,11 +61,11 @@ Instead of heavyweight upfront BRDs, PRDs, and Tech Specs feeding a waterfall ti
 
 ---
 
-## 4. Iterative Spec Roadmap
+## 4. Implementation record
 
 Safety verification is woven into **every** slice rather than isolated at the end.
 
-| Priority | Specification | Purpose |
+| Slice | Specification | Purpose |
 | :---: | :--- | :--- |
 | **1** | `SPEC-001` | Core loop, persona baseline, session state, rule precedence, `TurnResult` contract, and safe exit |
 | **2** | `SPEC-002` | Intent recognition, session memory, callbacks, typing/behavioral observations, and safe text-echoing |
@@ -66,21 +74,35 @@ Safety verification is woven into **every** slice rather than isolated at the en
 | **5** | [`SPEC-005`](./specs/005-discoveries-and-endings.md) | Hidden Easter eggs, a fictional achievement file, running gags and alternate farewells |
 | **6** | [`SPEC-006`](./specs/006-terminal-presentation.md) | Optional retro startup, colors, comic timing, a subtle glitch and a fictional speech test |
 | **7** | [`SPEC-007`](./specs/007-comedy-and-playtesting.md) | Cooperative play, the referee, delayed callbacks and two tested 20-exchange routes |
-| **8** | [`SPEC-008` draft](./specs/008-retro-display.md) | Test a player-selected blue-and-white display, legibility and terminal compatibility |
+| **8** | [`SPEC-008` guide](./specs/008-retro-display.md) | Optional blue-and-white terminal profile using existing flags |
 
 The first seven slices are playable in v0.7.1. The [human comedy round](./specs/007-comedy-and-playtesting.md#5-human-playtest) and real-terminal accessibility checks remain open. Keep the display constant during the comedy round. See [future development](./future-development.md) for other palettes, Windows distribution and proposed v1.0 criteria.
 
 ---
 
-## 5. Locked-In Decisions
+## 5. Project decisions and proposed work
 
 Use **gotoShell** in the game, documentation and [GitHub repository](https://github.com/mbagalman/gotoShell). Use lowercase `gotoshell` for the PyPI distribution, import package and command. Test both `gotoshell` and `python -m gotoshell` from an installed wheel.
 
+### Roadmap
+
+This is the single ordered plan after the first technical review. The numbers above identify specs, not release milestones.
+
+1. **Playtest the existing voice first.** Use the [facilitator sheet](./docs/playtest.md) and [SPEC-007](./specs/007-comedy-and-playtesting.md#5-human-playtest). Target two newcomers and two returning players. Record early exits and the first repeated stumble. Fix unsafe responses immediately. If nobody wants another turn, revise the middle and retest before expanding. Document a keep, cut or revise decision for each exchange before the public beta or substantial character work. License review and local packaging checks can proceed meanwhile.
+2. **Prepare the CLI beta.** Follow the [release checklist](#release-sequence). The CLI is the product. Python imports are experimental. A beta can ship before the refactor once the playtest findings and release checks are addressed.
+3. **Test the second voice on paper.** Write ten paired exchanges, a running joke and two endings. Compare the [character concepts](./future-development.md#personality-development) anonymously. If readers can distinguish them only by paperwork vocabulary, rewrite before building the second voice.
+4. **Refactor in reversible steps.** Capture the current behavior, then extract the referee scene first. Review the proposed interface against the ten written exchanges and the breakfast sequence before migrating more scenes. Follow the [migration plan](./docs/character-refactor.md). Evaluate the two voices in play before committing to more.
+5. **Broaden access.** Try a mobile-friendly browser build on itch.io and a standalone Windows download. Check [v1.0 readiness](./future-development.md#3-proposed-v10-readiness-review) including real terminals and screen readers. The optional [blue profile guide](./specs/008-retro-display.md) needs no separate release or comparison study. Reconsider a website and sponsorship only after observing repeat play.
+
 ### Release sequence
 
-- Keep GitHub as the source of record. Finish the comedy playtest and retro display review, then extend the current character's memory before adding the corporate mainframe.
-- Prepare a free offline PyPI release and a playable itch.io build. Test a browser version of the same engine with keyboard and phone input, local processing and an obvious way to quit. Verify licensing and package availability before publication.
-- Consider a standalone website after the browser trial. Follow the [distribution and sponsorship plan](./future-development.md#release-plan) for optional sponsor dialogue and ad-free offline builds.
+Keep the engine and creative work under one proprietary, source-available freeware license. The [proposed terms](./docs/gotoshell-license-draft.md) and [v0.7.2 release note](./CHANGELOG.md) are drafts. Keep the source public and the game free to play. Reserve commercial reuse and redistribution of modified builds for separate permission.
+
+1. Confirm the rights holder, review human authorship, third-party notices and contributions, and obtain any missing permissions. Check the draft against the [PyPI terms](https://policies.python.org/pypi.org/Terms-of-Service/), [itch.io terms](https://itch.io/docs/legal/terms) and [GitHub terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). Get legal review before adoption.
+2. On adoption, place the final text in the root `LICENSE`, link it from the README, update this plan's link and remove the draft. Use `setuptools>=77.0.3`, `license = "LicenseRef-gotoShell-Freeware-1.0"` and `license-files = ["LICENSE"]` in the appropriate build and project tables. Keep the same terms for engine and characters.
+3. Keep the four tested transcripts in the source archive as documented spoilers. Allowlist the two v0.5.1 and two v0.7.1 routes named in [the replay tests](./tests/test_review_fixes.py). Update [the manifest](./MANIFEST.in) and [release checker](./tools/check_release.py) together. Include all tests. Exclude other specs, the character bible, notebook, plans and review files. Check license text, metadata and exclusions in both archives. Only the source archive needs tests and replays.
+4. Replace relative README links with working repository links for PyPI. Preview the rendered page and check every link, including those to repository-only files. Verify the CLI support statement, version and release note. Record the reviewed changes in Git and build from a clean, identified commit. Recheck package availability. Rehearse with TestPyPI after rights review and before a production upload. Consider `0.7.2b1` for opt-in testing. The version is undecided and no upload is authorized by this plan.
+5. Install in a clean environment and exercise both launchers. For itch.io include notices in downloads and link terms from the listing and browser build. Confirm package and storefront rights separately.
 
 ### Gameplay and implementation
 

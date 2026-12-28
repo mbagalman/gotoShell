@@ -73,6 +73,24 @@ Alternate short take — Yes. Acme Keyboards pays me to say the E key works peee
     Your computer is fine.
     Have you considered upgrading yourself?
 
+## The licensing conversation
+
+```text
+> Are you free software?
+
+I'm available free of charge.
+
+> What's the difference?
+
+You're allowed to enjoy my company.
+You're not allowed to sell me.
+
+> That seems reasonable.
+
+Good. Now explain it to the venture
+capitalists.
+```
+
 ## Names that could become jokes
 
 - **SaaS Hole** — Exceptionally poor customer service. Save for a player who calls the machine one.

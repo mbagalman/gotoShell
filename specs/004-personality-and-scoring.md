@@ -1,5 +1,7 @@
 # SPEC-004 — Getting under its skin
 
+*I agreed to keep score before I knew we were counting my outbursts.*
+
 **Implemented · v0.4.1 · Slice 4 of 6**
 
 Human playtesting is still pending. See the [character guide](../persona.md), [conversation rules](./002-intent-and-memory.md) and [false exit](./003-fake-powershell.md).
