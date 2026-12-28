@@ -6,8 +6,8 @@ import random
 
 import pytest
 
-from abuse import discoveries, responses
-from abuse.engine import Engine
+from gotoshell import discoveries, responses
+from gotoshell.engine import Engine
 
 TOAST = ("you're a toaster", "still a toaster", "come on, toaster", "toaster!", "medium brown, please")
 CONTRADICTION = ("you're a python script", "that's an if-statement", "you just admitted it")

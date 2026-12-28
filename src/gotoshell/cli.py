@@ -6,9 +6,9 @@ import sys
 from collections.abc import Mapping
 from typing import TextIO
 
-from abuse import presentation, responses, shell_input
-from abuse.engine import Engine
-from abuse.presentation import PresentationOptions, Renderer
+from gotoshell import presentation, responses, shell_input
+from gotoshell.engine import Engine
+from gotoshell.presentation import PresentationOptions, Renderer
 
 
 def run_cli(

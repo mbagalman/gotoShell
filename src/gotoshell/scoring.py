@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
-    from abuse.engine import SessionState
+    from gotoshell.engine import SessionState
 
 # Event -> (credit key, value, ordinary topic consumed by the bonus).
 _BONUSES = {

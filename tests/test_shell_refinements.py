@@ -4,7 +4,7 @@ import random
 
 import pytest
 
-from abuse import Engine, fake_shell, responses
+from gotoshell import Engine, fake_shell, responses
 
 
 def session(*lines: str) -> Engine:

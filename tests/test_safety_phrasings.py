@@ -6,8 +6,8 @@ import random
 
 import pytest
 
-from abuse import responses
-from abuse.engine import Engine
+from gotoshell import responses
+from gotoshell.engine import Engine
 
 
 def _engine() -> Engine:

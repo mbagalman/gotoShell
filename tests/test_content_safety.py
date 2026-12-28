@@ -8,9 +8,9 @@ import re
 
 import pytest
 
-from abuse import discoveries, fake_shell, presentation, responses
-from abuse.cli import run_cli
-from abuse.engine import Engine
+from gotoshell import discoveries, fake_shell, presentation, responses
+from gotoshell.cli import run_cli
+from gotoshell.engine import Engine
 
 # Baseline blocklist of identity-targeted slurs and prohibited attack terms.
 # Note: Automated blocklists are a floor, not a ceiling—all lines also undergo

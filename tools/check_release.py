@@ -21,14 +21,14 @@ def check_launchers(wheel: Path, work: Path) -> None:
     windows = os.name == "nt"
     scripts = install / ("Scripts" if windows else "bin")
     python = scripts / ("python.exe" if windows else "python")
-    command = scripts / ("abuse.exe" if windows else "abuse")
+    command = scripts / ("gotoshell.exe" if windows else "gotoshell")
     subprocess.run(
         [python, "-m", "pip", "install", "--no-index", "--no-deps", wheel],
         cwd=work,
         env=env,
         check=True,
     )
-    for launch in ([python, "-m", "abuse"], [command]):
+    for launch in ([python, "-m", "gotoshell"], [command]):
         for flags in (["--help"], [], ["--retro"], ["--plain", "--retro"]):
             result = subprocess.run(
                 [*launch, *flags],
@@ -40,9 +40,10 @@ def check_launchers(wheel: Path, work: Path) -> None:
                 check=True,
                 timeout=15,
             )
-            expected = "Usage:" if flags == ["--help"] else "Session summary: 1 turn |"
+            expected = "Usage: gotoshell" if flags == ["--help"] else "Session summary: 1 turn |"
             if (
                 expected not in result.stdout
+                or (flags != ["--help"] and "gotoShell" not in result.stdout)
                 or "\x1b" in result.stdout
                 or "READY" in result.stdout
             ):

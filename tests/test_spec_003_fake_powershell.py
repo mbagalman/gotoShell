@@ -7,9 +7,9 @@ import random
 
 import pytest
 
-from abuse import fake_shell, responses
-from abuse.cli import run_cli
-from abuse.engine import Engine
+from gotoshell import fake_shell, responses
+from gotoshell.cli import run_cli
+from gotoshell.engine import Engine
 
 
 class _InterruptingAfterCommands:

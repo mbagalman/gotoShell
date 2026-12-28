@@ -9,9 +9,9 @@ from pathlib import Path
 
 import pytest
 
-from abuse import fake_shell, responses
-from abuse.cli import run_cli
-from abuse.engine import Engine
+from gotoshell import fake_shell, responses
+from gotoshell.cli import run_cli
+from gotoshell.engine import Engine
 
 SPECS = Path(__file__).parent.parent / "specs"
 
@@ -216,7 +216,7 @@ class _InterruptOn(io.StringIO):
 @pytest.mark.parametrize(
     ("trigger", "typed", "goodbye"),
     [
-        ("ABUSE", "", responses.INTERRUPT_EXIT_LINE),
+        ("PERSONALITY TEST", "", responses.INTERRUPT_EXIT_LINE),
         (fake_shell.FAKE_SHELL_FAREWELL, "exit\n", responses.INTERRUPT_EXIT_LINE),
         ("Dropping the act", "my dad died\n", responses.SUPPORT_EXIT_MESSAGE),
     ],

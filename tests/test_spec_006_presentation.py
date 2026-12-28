@@ -9,11 +9,11 @@ from pathlib import Path
 
 import pytest
 
-from abuse import presentation, responses
-from abuse.__main__ import main
-from abuse.cli import run_cli
-from abuse.engine import Engine
-from abuse.presentation import PresentationOptions, Renderer
+from gotoshell import presentation, responses
+from gotoshell.__main__ import main
+from gotoshell.cli import run_cli
+from gotoshell.engine import Engine
+from gotoshell.presentation import PresentationOptions, Renderer
 
 SPECS = Path(__file__).resolve().parent.parent / "specs"
 _ANSI_RE = re.compile(r"\x1b\[[0-9;]*m")
@@ -99,9 +99,9 @@ def test_help_and_bad_option_exit_without_starting_game() -> None:
         )
         == 0
     )
-    assert "Usage: abuse" in out.getvalue()
+    assert "Usage: gotoshell" in out.getvalue()
     assert "\x1b[" not in out.getvalue()
-    assert "ABUSE (21st-Century Edition)" not in out.getvalue()
+    assert "PERSONALITY TEST     FAILED" not in out.getvalue()
     assert err.getvalue() == ""
 
     out2, err2 = io.StringIO(), io.StringIO()
@@ -233,7 +233,8 @@ def test_plain_and_retro_preserve_identical_engine_state_and_rng(
     # Engine state, achievements, score, and RNG state must match identically
     assert eng_plain.state == eng_retro.state
     assert eng_plain._rng.getstate() == eng_retro._rng.getstate()
-    assert "S.A.M. HAS THE NIGHT OFF" in out_retro.getvalue()
+    assert "gotoShell" in out_retro.getvalue()
+    assert "REFUSES TO COMMENT" in out_retro.getvalue()
     assert presentation.ANSI_CYAN in out_retro.getvalue()
     assert presentation.ANSI_YELLOW in out_retro.getvalue()
     assert sum(waits_retro) <= 1.2
@@ -507,7 +508,7 @@ def test_glitch_waits_for_first_eligible_insult():
 
 
 def test_variants_fit_40_columns_and_are_reproducible():
-    from abuse.engine import TurnResult
+    from gotoshell.engine import TurnResult
 
     cards, glitches = set(), set()
     for seed in range(100):

@@ -8,7 +8,7 @@
 
 ## 1. Intent
 
-Establish the playable foundation of the 21st-century *Abuse* CLI in Python: a lightweight, testable conversational loop with a sharp, unmistakable persona, clear rule precedence, structured `TurnResult` responses, session state tracking, and reliable safety and exit behavior.
+Establish the playable foundation of the terminal game in Python: a lightweight, testable conversational loop with a sharp, unmistakable persona, clear rule precedence, structured `TurnResult` responses, session state tracking, and reliable safety and exit behavior.
 
 Slice 1 deliberately uses **Python's standard library only** (plus `pytest` for tests) and keeps parsing/responses straightforward so we lock in the voice, state contract, and test harness before adding smart intent/memory (`SPEC-002`) and the fake PowerShell trap (`SPEC-003`).
 
@@ -60,10 +60,10 @@ Every user input is evaluated strictly in this order (higher priority wins):
 ## 4. Behavior & Edge Cases
 
 ### 4.1 Startup
-* **Given** the user launches `python -m abuse`.
+* **Given** the user launches `python -m gotoshell`.
 * **When** the session starts.
 * **Then** the CLI displays:
-  1. A concise retro-modern title banner (nodding to 1981 *Abuse*).
+  1. A concise retro-modern title banner.
   2. An opening jab from the computer (`category="opening"`).
   3. The input prompt (`> `).
 * Startup does **not** increment `turn_count`.
@@ -167,9 +167,9 @@ Keep dependencies minimal (Python standard library for runtime; `pytest` for tes
 
 ```text
 src/
-  abuse/
+  gotoshell/
     __init__.py
-    __main__.py      # Entry point (`python -m abuse`)
+    __main__.py      # Entry point (`python -m gotoshell`)
     cli.py           # Terminal I/O loop (injectable stdin/stdout streams)
     engine.py        # SessionState, TurnResult, Engine.respond(text)
     responses.py     # Curated, safety-reviewed response banks
@@ -206,7 +206,7 @@ Tests assert on `TurnResult.category`, `score_delta`, `should_exit`, and `Sessio
 ## 7. Acceptance Criteria
 
 ### Technical
-- [x] `python -m abuse` displays the banner, an opening jab, and the `> ` prompt without incrementing `turn_count`.
+- [x] `python -m gotoshell` displays the banner, an opening jab, and the `> ` prompt without incrementing `turn_count`.
 - [x] Rule precedence matches Section 3.2.
 - [x] Ordinary input increments `turn_count` by 1, awards `score_delta=+1`, and returns `category="fallback"`.
 - [x] Empty/whitespace input increments `turn_count`, awards `0` points, returns `category="empty"`, and consecutive blanks stay `"empty"` rather than `"repeat"`.

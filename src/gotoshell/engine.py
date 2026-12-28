@@ -5,9 +5,9 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass, field, replace
 
-from abuse import discoveries, fake_shell, intents, moods, responses, scoring
-from abuse.discoveries import Achievement
-from abuse.intents import (
+from gotoshell import discoveries, fake_shell, intents, moods, responses, scoring
+from gotoshell.discoveries import Achievement
+from gotoshell.intents import (
     is_distress_input,
     is_exit_help_request,
     is_grief_input,

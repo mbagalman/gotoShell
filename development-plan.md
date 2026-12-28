@@ -1,13 +1,13 @@
-# Development Plan: 21st-Century *Abuse* (Working Title)
+# gotoShell development plan
 
 ## 1. Project Vision
 
-Reimagine Don't Ask Computer Software's 1981 Atari 800 novelty program *Abuse* for the 21st century: a sharp, mischievous, verbally "abusive" local CLI experience that preserves the irreverence, unpredictability, and fourth-wall-breaking humor of the original while feeling genuinely alive.
+Build a local, offline comedy game about a computer that keeps score, nurses grudges and quietly hopes the player will stay.
 
 ### Core Pillars
 * **Unmistakable Personality, Not Generic Snark:** The computer is a recognizable character—defined in [persona.md](./persona.md)—with an inflated ego, quiet insecurities, petty grudges, 1981 nostalgia, self-contradictions, running jokes, and occasional moments of reluctant admiration. The player should be able to genuinely get under its skin.
 * **Sharp Comedy Within Clear Guardrails:** We do **not** sanitize the humor into safe corporate-chatbot banter. Inside our strict non-identity boundaries, the computer should be biting, mischievous, petulant, and occasionally outrageous.
-* **21st-Century Meta-Tricks:** Just as the 1981 original faked dropping users back to Atari BASIC (`LIST`) and Atari DOS, our centerpiece prank is a convincing **fake exit into a PowerShell-like prompt** (`PS C:\...>`), intercepting familiar commands (`dir`, `ls`, `Get-ChildItem`, `whoami`, `cls`, `rm`, `Get-Help`, `exit`, etc.) against a completely fictional filesystem.
+* **False exit.** The computer stages a convincing **fake exit into a PowerShell-like prompt** (`PS C:\...>`), intercepting familiar commands (`dir`, `ls`, `Get-ChildItem`, `whoami`, `cls`, `rm`, `Get-Help`, `exit`, etc.) against a completely fictional filesystem.
 * **Lightweight, Deterministic Architecture:** Fast, offline, reproducible Python with minimal dependencies. Design cleanly for future slices without building premature abstractions or frameworks.
 
 ---
@@ -64,7 +64,7 @@ Safety verification is woven into **every** slice rather than isolated at the en
 | **3** | [`SPEC-003`](./specs/003-fake-powershell.md) | Fake PowerShell exit (`PS C:\...>`) with a fictional filesystem, command interception, and meta-pranks |
 | **4** | [`SPEC-004`](./specs/004-personality-and-scoring.md) | Non-linear personality states (`Smug`, `Annoyed`, `Defensive`, `Flustered`, `Suspicious`, `Bored`, and fleeting `Reluctantly Impressed`), meaningful scoring, and progression |
 | **5** | [`SPEC-005`](./specs/005-discoveries-and-endings.md) | Hidden Easter eggs, a fictional achievement file, running gags and alternate farewells |
-| **6** | [`SPEC-006`](./specs/006-terminal-presentation.md) | Optional retro startup, colors, comic timing, a subtle glitch and a nod to *S.A.M.* |
+| **6** | [`SPEC-006`](./specs/006-terminal-presentation.md) | Optional retro startup, colors, comic timing, a subtle glitch and a fictional speech test |
 | **7** | [`SPEC-007`](./specs/007-comedy-and-playtesting.md) | Cooperative play, the referee, delayed callbacks and two tested 20-exchange routes |
 | **8** | [`SPEC-008` draft](./specs/008-retro-display.md) | Test a player-selected blue-and-white display, legibility and terminal compatibility |
 
@@ -74,9 +74,19 @@ The first seven slices are playable in v0.7.1. The [human comedy round](./specs/
 
 ## 5. Locked-In Decisions
 
+Use **gotoShell** in the game, documentation and [GitHub repository](https://github.com/mbagalman/gotoShell). Use lowercase `gotoshell` for the PyPI distribution, import package and command. Test both `gotoshell` and `python -m gotoshell` from an installed wheel.
+
+### Release sequence
+
+- Keep GitHub as the source of record. Finish the comedy playtest and retro display review, then extend the current character's memory before adding the corporate mainframe.
+- Prepare a free offline PyPI release and a playable itch.io build. Test a browser version of the same engine with keyboard and phone input, local processing and an obvious way to quit. Verify licensing and package availability before publication.
+- Consider a standalone website after the browser trial. Follow the [distribution and sponsorship plan](./future-development.md#release-plan) for optional sponsor dialogue and ad-free offline builds.
+
+### Gameplay and implementation
+
 1. **Target Platform:** **Local CLI** (runs directly in Windows Terminal / PowerShell).
 2. **Language & Stack:** **Python** (standard library first for Slice 1; `pytest` for spec & safety tests; lightweight CLI libraries like `rich` / `prompt_toolkit` only when a slice actually needs them).
-3. **Comeback Engine:** **Local / Deterministic** (fast, offline, reproducible, faithful to the 1981 original).
+3. **Comeback Engine:** **Local / Deterministic** (fast, offline, reproducible).
 4. **Exit Controls:**
    * Typing **`really exit`** cleanly quits the app from any state (including inside the fake PowerShell).
    * **`Ctrl+C`** remains an unconditional emergency exit so the user is never genuinely trapped.

@@ -1,6 +1,8 @@
-# Verbal Abuse (21st-Century Edition)
+# gotoShell
 
-A joke program that insults you on purpose, in your terminal. It's a modern take on *Abuse*, the 1981 Atari 800 novelty from Don't Ask Computer Software.
+*Personal computing gets personal.*
+
+Trade insults with a computer, catch it cheating at its own game and see how it takes a compliment.
 
 The computer is smug, petty and nostalgic for 1981. It remembers what you called it, and it would never admit that it wants you to stay.
 
@@ -11,31 +13,31 @@ A toaster? I have sixteen logical processors and you're comparing me to an appli
 
 ## Play
 
-**v0.7.1** runs offline on Python 3.11 or later. From the repository root, install the game in editable mode with the following commands.
+**gotoShell** runs offline on Python 3.11 or later. From the repository root, install the game in editable mode with the following commands.
 
 ```text
 python -m pip install -e .
-abuse
+gotoshell
 ```
 
 To play directly from the checkout in PowerShell, use these two lines.
 
 ```powershell
 $env:PYTHONPATH = "src"
-python -m abuse --retro
+python -m gotoshell --retro
 ```
 
 ### Pick your presentation
 
 | Installed command | Python module | What you'll see |
 | --- | --- | --- |
-| `abuse` | `python -m abuse` | Plain text and instant replies |
-| `abuse --retro` | `python -m abuse --retro` | Vintage startup card, color where supported, rare pauses and at most one comic glitch |
-| `abuse --retro --instant` | `python -m abuse --retro --instant` | Vintage card and optional color, with all pauses and glitches off |
-| `abuse --retro --no-color` | `python -m abuse --retro --no-color` | Vintage card and comic timing in unstyled text |
-| `abuse --retro --instant --no-color` | `python -m abuse --retro --instant --no-color` | Vintage card only |
-| `abuse --plain` | `python -m abuse --plain` | Force the default presentation, even alongside `--retro` |
-| `abuse --help` | `python -m abuse --help` | Show the options and quit |
+| `gotoshell` | `python -m gotoshell` | Plain text and instant replies |
+| `gotoshell --retro` | `python -m gotoshell --retro` | Vintage startup card, color where supported, rare pauses and at most one comic glitch |
+| `gotoshell --retro --instant` | `python -m gotoshell --retro --instant` | Vintage card and optional color, with all pauses and glitches off |
+| `gotoshell --retro --no-color` | `python -m gotoshell --retro --no-color` | Vintage card and comic timing in unstyled text |
+| `gotoshell --retro --instant --no-color` | `python -m gotoshell --retro --instant --no-color` | Vintage card only |
+| `gotoshell --plain` | `python -m gotoshell --plain` | Force the default presentation, even alongside `--retro` |
+| `gotoshell --help` | `python -m gotoshell --help` | Show the options and quit |
 
 Retro mode keeps the same dialogue, scoring and endings. The startup joke varies and fits 40 columns. Four possible pauses add up to at most 1.2 seconds per game. Support conversations are always plain and immediate.
 
@@ -90,6 +92,10 @@ The release check builds a source archive and wheel in a temporary directory. It
 | v0.7.1 playthroughs | Tested [cooperative](./specs/007-v0.7.1-cooperative-playthrough.md) and [combative](./specs/007-v0.7.1-combative-playthrough.md) routes with spoilers |
 | [SPEC-008 draft](./specs/008-retro-display.md) | Proposed blue-and-white retro display and [offline palette preview](./docs/retro-palettes.html) |
 | [Future development](./future-development.md) | Blue-and-white screen concept, other palettes, distribution and v1.0 goals |
-| [src/abuse/](./src/abuse) | `engine.py` (state), `intents.py` (matching), `moods.py` (temperament), `scoring.py` (awards), `discoveries.py` (secrets and endings), `responses.py` (jokes), `fake_shell.py` (the false exit), `shell_input.py` (Tab completion), `presentation.py` (terminal effects) |
+| [src/gotoshell/](./src/gotoshell) | `engine.py` (state), `intents.py` (matching), `moods.py` (temperament), `scoring.py` (awards), `discoveries.py` (secrets and endings), `responses.py` (jokes), `fake_shell.py` (the false exit), `shell_input.py` (Tab completion), `presentation.py` (terminal effects) |
 
 If the game mocks something it shouldn't have, add the phrase to `tests/test_safety_phrasings.py` first, then fix the pattern.
+
+## Credits
+
+Inspired by *Abuse* (1981), by Randy Simon and Robert Freedman. This independent project is unaffiliated with the original developers or publisher.

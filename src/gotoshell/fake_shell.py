@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 
-from abuse import discoveries
+from gotoshell import discoveries
 
 ROOT_PATH = r"C:\Users\Player"
 

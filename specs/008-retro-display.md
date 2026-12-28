@@ -12,17 +12,17 @@ Start with a **reversible, player-selected terminal profile** for a continuous b
 
 | Treatment | Background | Text | How to try it |
 | --- | --- | --- | --- |
-| Classic | Player's usual theme | Default body with cyan and yellow accents where supported | `abuse --retro` |
-| Blue and white | Deep blue `#123B91` | Warm white `#F4F7FF` | Select the separate profile, then run `abuse --retro --no-color` |
-| Plain | Player's usual theme | Terminal defaults | `abuse --plain` |
+| Classic | Player's usual theme | Default body with cyan and yellow accents where supported | `gotoshell --retro` |
+| Blue and white | Deep blue `#123B91` | Warm white `#F4F7FF` | Select the separate profile, then run `gotoshell --retro --no-color` |
+| Plain | Player's usual theme | Terminal defaults | `gotoshell --plain` |
 
 The values are an artistic choice. Avoid claims of authentic Atari color reproduction. Keep Green and Amber in the preview for later consideration. Keep the current title, diagnostics and surprise of the fake PowerShell.
 
 ### First minute
 
-1. In a terminal that supports separate profiles, make an optional copy of the usual profile. Give the copy a recognizable name such as **Abuse Blue**. Leave the default profile alone.
+1. In a terminal that supports separate profiles, make an optional copy of the usual profile. Give the copy a recognizable name such as **Terminal Blue**. Leave the default profile alone.
 2. In that copy only, select the two colors above. Check the cursor, selected text and typed letters against the blue. Keep the player's normal font, size and keyboard settings.
-3. Start a tab using the copy. Run `abuse --retro --no-color` or `python -m abuse --retro --no-color`. Add `--instant` for immediate responses. The terminal supplies both colors. Disabling game color keeps the existing cyan and yellow accents out of the way.
+3. Start a tab using the copy. Run `gotoshell --retro --no-color` or `python -m gotoshell --retro --no-color`. Add `--instant` for immediate responses. The terminal supplies both colors. Disabling game color keeps the existing cyan and yellow accents out of the way.
 4. Leave with `really exit` or Ctrl+C. The tab stays blue because the profile belongs to the terminal. Return to the usual tab or close the separate tab. The guide should explain how to remove the optional copy.
 
 If the terminal lacks separate profiles, keep the usual theme and offer the offline study. No administrator access, profile installation, font download or configuration change is required to play.
@@ -53,7 +53,7 @@ This excerpt omits the randomized opening and the factual summary. Let the playe
 
 A profile colors the whole field, including unused cells, input echo and wrapped lines. Styling only the strings the game writes leaves visible gaps. It also cannot reliably style typed text without keeping terminal attributes active while waiting for input.
 
-**Optional second experiment, subject to review.** If people like Blue but cannot set it up, prototype styling only the vintage card and ordinary prompt in the [renderer](../src/abuse/presentation.py). Compare the result with the full field. A future option would need an explicit name, capability detection, help text and tests for conflicting flags. This draft reserves no flag. A strip of blue behind a prompt should be described as an accent.
+**Optional second experiment, subject to review.** If people like Blue but cannot set it up, prototype styling only the vintage card and ordinary prompt in the [renderer](../src/gotoshell/presentation.py). Compare the result with the full field. A future option would need an explicit name, capability detection, help text and tests for conflicting flags. This draft reserves no flag. A strip of blue behind a prompt should be described as an accent.
 
 Do not change a system palette, the default profile, the console mode or the window size. Do not clear the screen, erase scrollback, switch buffers, paint rows of spaces or intercept ordinary keyboard input for styling. Keep the existing Windows completion editor isolated to the simulated prompt. Avoid sound, scan lines, flicker, custom fonts and cursor tricks.
 

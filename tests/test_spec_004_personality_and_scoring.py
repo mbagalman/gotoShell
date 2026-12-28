@@ -7,9 +7,9 @@ import random
 
 import pytest
 
-from abuse import fake_shell, responses
-from abuse.cli import run_cli
-from abuse.engine import Engine
+from gotoshell import fake_shell, responses
+from gotoshell.cli import run_cli
+from gotoshell.engine import Engine
 
 
 def _seed_for_first_line(category: str, target_line: str, trigger_text: str) -> int:

@@ -34,20 +34,20 @@ In retro mode the game waits a quarter second before “You're welcome.” and h
 | How does a player try the new presentation? | One opt-in preset, `--retro`, on both entry points. | Give the whole experience a single switch. |
 | Can a player keep the colors without the pauses? | Yes, with `--retro --instant`. Offer `--no-color` independently. | Let players control timing and contrast separately. |
 | How close to 1981? | A short original startup card, a simple palette and one optional text glitch. | Evoke the period while preserving the modern conversation. |
-| What about sound? | Silent throughout. A fictional speech diagnostic nods to S.A.M. | No device access, speech assets, bell or volume surprises. |
+| What about sound? | Silent throughout. A fictional speech diagnostic appears on startup. | No device access, speech assets, bell or volume surprises. |
 | How often should the computer hesitate? | At most four times across an entire session. | Make a hesitation feel like a rare lapse in composure. |
 
 ## 3. Launch contract
 
-Both `abuse` and `python -m abuse` accept the same arguments. See the [launch guide](../README.md#pick-your-presentation).
+Both `gotoshell` and `python -m gotoshell` accept the same arguments. See the [launch guide](../README.md#pick-your-presentation).
 
 | Command | Startup | Color | Pauses | Glitch |
 | --- | --- | --- | --- | --- |
-| `abuse` or `abuse --plain` | Current | Off | Off | Off |
-| `abuse --retro` | Vintage | If supported | On | At most one |
-| `abuse --retro --instant` | Vintage | If supported | Off | Off |
-| `abuse --retro --no-color` | Vintage | Off | On | At most one |
-| `abuse --retro --instant --no-color` | Vintage | Off | Off | Off |
+| `gotoshell` or `gotoshell --plain` | Current | Off | Off | Off |
+| `gotoshell --retro` | Vintage | If supported | On | At most one |
+| `gotoshell --retro --instant` | Vintage | If supported | Off | Off |
+| `gotoshell --retro --no-color` | Vintage | Off | On | At most one |
+| `gotoshell --retro --instant --no-color` | Vintage | Off | Off | Off |
 
 1. If **either** stream is redirected or lacks a usable `isatty()`, select the existing plain presentation for the whole session. Do the same for `TERM=dumb`. When only color support is uncertain, omit color.
 2. An explicitly selected `--plain` always wins, regardless of flag order. `--instant` and `--no-color` can only remove effects. A nonempty `NO_COLOR` environment setting disables color. Apply these checks to injected renderers as well. Windows inspects the output handle for existing virtual terminal processing. Other systems check the terminal family. Unknown capabilities fall back to unstyled text. Never change the console mode.
@@ -56,15 +56,15 @@ Both `abuse` and `python -m abuse` accept the same arguments. See the [launch gu
 
 ## 4. Vintage startup and palette
 
-A single static card replaces the existing banner in retro mode. Keep the game title, historical credit, playful warning and real exit instructions visible. Print it once, without a timed boot sequence, followed by the existing seeded opening and the usual prompt.
+A single static card replaces the existing banner in retro mode. Keep the startup diagnostic, playful warning and real exit instructions visible. Print it once, without a timed boot sequence, followed by the existing seeded opening and the usual prompt.
 
 ```text
-ABUSE (21st-Century Edition)
-Inspired by Don't Ask Software (1981)
+gotoShell
+PERSONALITY TEST     FAILED
 A joke program. Expect insults.
 
 MEMORY TEST     PASSED
-SPEECH TEST     S.A.M. HAS THE NIGHT OFF
+SPEECH TEST     REFUSES TO COMMENT
 TACT            0 BYTES FREE
 READY
 

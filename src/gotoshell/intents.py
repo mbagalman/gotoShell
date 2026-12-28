@@ -86,7 +86,7 @@ _SELF_DEPRECATION_RE = re.compile(
 
 # What may follow "leave"/"quit"/"get out" when the player means this program, not a job or a debt.
 _LEAVE_TAIL = (
-    r"(?=\s*(?:$|[?.!,;])|\s+(?:of\s+)?(?:this|here|it|that|now|home|please|abuse|already|without|"
+    r"(?=\s*(?:$|[?.!,;])|\s+(?:of\s+)?(?:this|here|it|that|now|home|please|abuse|gotoshell|already|without|"
     r"(?:the\s+|your\s+)?(?:game|app|program|terminal|prompt|shell|powershell|conversation))\b)"
 )
 _EXIT_HELP_PATTERNS: tuple[re.Pattern[str], ...] = (
@@ -170,7 +170,7 @@ _NOSTALGIA_RE = re.compile(
 )
 _AI_TECH_RE = re.compile(
     r"\b(python|script|if[\s-]?statements?|chatbot|chat\s+bot|artificial\s+intelligence|"
-    r"ai|llm|gpt|del\s+abuse|import\s+abuse|source\s+code|algorithm)\b"
+    r"ai|llm|gpt|del\s+gotoshell|import\s+gotoshell|source\s+code|algorithm)\b"
     r"|\b(?:just|nothing but|nothing more than)\s+(?:some\s+|a\s+(?:(?:bunch|pile)\s+of\s+|computer\s+)?)?(?:code|software|program)\b"
 )
 # Match a direct comparison in its own clause. Merely mentioning "you"
@@ -184,7 +184,7 @@ _CODE_JAB = re.compile(
 )
 _BOT_JAB = re.compile(
     r"(?:(?:you(?:'re|re| are)|ur) )?(?:(?:just|a|an|stupid|dumb) )*(?:chat ?bot|ai|llm|gpt)"
-    r"|(?:import|del) abuse"
+    r"|(?:import|del) gotoshell"
 )
 _TECH_QUESTION = re.compile(r"^(?:are|aren'?t|do|did|can|were|how|what|why|who|which|is|does|was)\b")
 _REBUTTAL = re.compile(

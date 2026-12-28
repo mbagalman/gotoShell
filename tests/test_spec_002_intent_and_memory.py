@@ -6,8 +6,8 @@ import random
 
 import pytest
 
-from abuse import responses
-from abuse.engine import Engine
+from gotoshell import responses
+from gotoshell.engine import Engine
 
 
 # 1. All 14 conversational intent categories
@@ -54,7 +54,8 @@ def test_all_fourteen_intent_categories(text: str, expected_category: str) -> No
         ("You are just a glorified calculator.", "intent_appliance"),
         ("Are you a chatbot?", "intent_ai_tech"),
         ("Are you an AI?", "intent_ai_tech"),
-        ("del abuse", "intent_ai_tech"),
+        ("del gotoshell", "intent_ai_tech"),
+        ("import gotoShell", "intent_ai_tech"),
         ("BASIC", "intent_nostalgia"),
         ("1981 was better", "intent_nostalgia"),
         ("I'm going to turn you off", "intent_unplug"),

@@ -7,9 +7,9 @@ import random
 
 import pytest
 
-from abuse import responses
-from abuse.cli import run_cli
-from abuse.engine import MAX_INPUT_LENGTH, Engine, normalize_input
+from gotoshell import responses
+from gotoshell.cli import run_cli
+from gotoshell.engine import MAX_INPUT_LENGTH, Engine, normalize_input
 
 
 class _InterruptingInput:
@@ -185,7 +185,8 @@ def test_cli_runs_banner_turns_and_real_exit() -> None:
     text = out.getvalue()
 
     assert code == 0
-    assert "ABUSE (21st-Century Edition)" in text
+    assert "gotoShell" in text
+    assert "PERSONALITY TEST     FAILED" in text
     assert "Session summary: 1 turn | Buttons pushed: 1" in text
 
 

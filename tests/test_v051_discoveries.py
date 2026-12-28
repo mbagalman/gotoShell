@@ -4,9 +4,9 @@ import random
 
 import pytest
 
-from abuse import discoveries, responses
-from abuse.discoveries import Achievement
-from abuse.engine import Engine
+from gotoshell import discoveries, responses
+from gotoshell.discoveries import Achievement
+from gotoshell.engine import Engine
 
 TOAST = ("you're a toaster",) * 4
 PRAISE = ("you're funny", "I mean it")

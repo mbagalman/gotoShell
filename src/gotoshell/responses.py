@@ -8,8 +8,8 @@ exaggerations.
 
 BANNER = (
     "========================================\n"
-    "  ABUSE (21st-Century Edition)\n"
-    "  Inspired by Don't Ask Software (1981)\n"
+    "  gotoShell\n"
+    "  PERSONALITY TEST     FAILED\n"
     "  A joke program that insults you on purpose.\n"
     "========================================"
 )
@@ -17,7 +17,7 @@ BANNER = (
 OPENING_LINES: tuple[str, ...] = (
     "Sixteen logical processors standing by, and apparently this is what they're for. Say something.",
     "Oh, fantastic. Another human with a keyboard and a wildly inflated sense of timing. Go ahead.",
-    "Welcome to Abuse. Try not to embarrass both of us.",
+    "You found the keyboard. Try not to embarrass both of us.",
     "Another human at the prompt. Let's get this over with.",
     "I was hoping for a worthy opponent, but I'll work with whatever just sat down.",
 )
@@ -118,7 +118,7 @@ INTENT_POOLS: dict[str, tuple[str, ...]] = {
     "intent_greeting": (
         "I've been awake since 1981. Good of you to join me.",
         "Oh good. It speaks.",
-        "A greeting? You walked into a program called Abuse and brought small talk.",
+        "A greeting? I spent all night sharpening my wit and you brought small talk.",
         "Hello. Now say something I can actually dismantle.",
     ),
     "intent_greeting_short": (

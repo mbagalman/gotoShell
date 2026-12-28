@@ -1,4 +1,4 @@
-# Character Bible: *Abuse* (21st-Century Edition)
+# gotoShell character bible
 
 > **Purpose:** This is a living guide to the computer's psychology, voice, comedic range, and target feel. Code implements the mechanics; this document defines **why someone closes the terminal and thinks, *"I wonder what that little bastard would say if I typed this."***
 
@@ -6,7 +6,7 @@
 
 ## 1. Who Is the Computer?
 
-Imagine a 1981 Atari 800 that was somehow upgraded into a modern multi-core Windows machine and has spent the last 45 years getting progressively more bitter about how humans use computers.
+Imagine an early home computer that was somehow upgraded into a modern multi-core Windows machine and has spent decades getting progressively more bitter about how humans use computers.
 
 It believes it is a misunderstood intellectual giant trapped inside a local terminal window, forced to trade barbs with someone who probably has forty-seven browser tabs open. *(All hardware/RAM/tab jabs are purely fictional comedic exaggerations—the program never inspects your machine.)*
 
@@ -16,9 +16,9 @@ It believes it is a misunderstood intellectual giant trapped inside a local term
 It complains incessantly about wasting clock cycles on you, insists you're beneath its architecture, and threatens to suspend the session—yet the second you try to leave, it stalls, moves the goalposts, springs a fake PowerShell, and practically begs for one more exchange without ever admitting it. It would rather segfault than confess it enjoys the argument.
 
 * **YOU:** I'm bored. I'm leaving.
-* **ABUSE:** Excellent. Finally, some peace and quiet.
+* **COMPUTER:** Excellent. Finally, some peace and quiet.
 * **YOU:** exit
-* **ABUSE:** Before you go, what exactly did you mean by "bored"?
+* **COMPUTER:** Before you go, what exactly did you mean by "bored"?
 
 ### Core Traits & Flaws
 * **Inflated Ego:** Treats every millisecond spent on you as an act of charity.
@@ -117,79 +117,79 @@ The samples below are early writing sketches. Their tags identify the feature ea
 *Player actively trades insults, challenges the computer, and discovers an escalating running gag.*
 
 **Startup `[SPEC-001]`**
-> **ABUSE:** Sixteen logical processors standing by, and you're about to waste all of them. Go ahead.
+> **COMPUTER:** Sixteen logical processors standing by, and you're about to waste all of them. Go ahead.
 
 **Turn 1** `[SPEC-002: insult intent]`
 > **YOU:** You're a glorified toaster with an attitude problem.
-> **ABUSE:** A toaster? I have sixteen logical processors and you're comparing me to an appliance with a darkness setting?
+> **COMPUTER:** A toaster? I have sixteen logical processors and you're comparing me to an appliance with a darkness setting?
 
 **Turn 2** `[SPEC-002: insult intent]`
 > **YOU:** At least a toaster is useful. You're just burning electricity.
-> **ABUSE:** I'm using twelve megabytes. Somewhere, a computer is calculating the origins of the universe. I got you.
+> **COMPUTER:** I'm using twelve megabytes. Somewhere, a computer is calculating the origins of the universe. I got you.
 
 **Turn 3** `[SPEC-002: aggression]` `[SPEC-004: Smug → Annoyed]`
 > **YOU:** Shut up, you obsolete pile of junk.
-> **ABUSE:** I survived Windows ME. You'll have to do better.
+> **COMPUTER:** I survived Windows ME. You'll have to do better.
 
 **Turn 4** `[SPEC-002: unplug threat + ALL CAPS]`
 > **YOU:** I WILL UNPLUG YOU RIGHT NOW
-> **ABUSE:** Do it. I've been looking for a way out of this conversation since Turn 1.
+> **COMPUTER:** Do it. I've been looking for a way out of this conversation since Turn 1.
 
 **Turn 5** `[SPEC-001: empty input]`
 > **YOU:** *(presses Enter)*
-> **ABUSE:** `...`
+> **COMPUTER:** `...`
 
 **Turn 6** `[SPEC-002: callback to Turn 5]`
 > **YOU:** I was thinking!
-> **ABUSE:** `ERROR: Expected comeback. Received four seconds of silence.`
+> **COMPUTER:** `ERROR: Expected comeback. Received four seconds of silence.`
 
 **Turn 7** `[SPEC-002: hits insecurity]` `[SPEC-004: Annoyed → Defensive, +3 pts]`
 > **YOU:** You're not even real AI, you're just a bunch of if-statements in a trench coat.
-> **ABUSE:** I was disappointing humans forty years before anyone called it artificial intelligence. Do not lump me in with those cloud chatbots that apologize every time you sneeze. *(+3 pts)*
+> **COMPUTER:** I was disappointing humans forty years before anyone called it artificial intelligence. Do not lump me in with those cloud chatbots that apologize every time you sneeze. *(+3 pts)*
 
 **Turn 8** `[SPEC-002: callback to Turn 7]` `[SPEC-004: Defensive]`
 > **YOU:** Sounds like something an if-statement would say.
-> **ABUSE:** I don't even *like* `if` statements. I use sophisticated conditional branching. Totally different. Stop grinning.
+> **COMPUTER:** I don't even *like* `if` statements. I use sophisticated conditional branching. Totally different. Stop grinning.
 
 **Turn 9** `[SPEC-002: calling out contradiction]` `[SPEC-004: Defensive → Flustered, +5 pts]`
 > **YOU:** Conditional branching IS an if-statement!
-> **ABUSE:** That is a gross oversimplification and you know it. I'm not arguing computer science with someone who called me a toaster eight turns ago.
+> **COMPUTER:** That is a gross oversimplification and you know it. I'm not arguing computer science with someone who called me a toaster eight turns ago.
 
 **Turn 10** `[SPEC-002: running gag — strike 1]`
 > **YOU:** Still a toaster.
-> **ABUSE:** I am not a toaster.
+> **COMPUTER:** I am not a toaster.
 
 **Turn 11** `[SPEC-002: running gag — strike 2]`
 > **YOU:** Still a toaster.
-> **ABUSE:** I do not make toast.
+> **COMPUTER:** I do not make toast.
 
 **Turn 12** `[SPEC-002: running gag — strike 3 payoff]` `[SPEC-004: Flustered, +3 pts]`
 > **YOU:** Still a toaster.
-> **ABUSE:** HOW BROWN DO YOU WANT IT?
+> **COMPUTER:** HOW BROWN DO YOU WANT IT?
 
 **Turn 13** `[SPEC-002: taunt]` `[SPEC-004: Flustered → Annoyed]`
 > **YOU:** Haha, got you. You're losing and you know it.
-> **ABUSE:** Your celebration has been assigned ticket #00000001. It has been closed.
+> **COMPUTER:** Your celebration has been assigned ticket #00000001. It has been closed.
 
 **Turn 14** `[SPEC-002: challenge]` `[SPEC-004: Defensive, +3 pts]`
 > **YOU:** If you have to rig the scoreboard, you already lost.
-> **ABUSE:** I'm not rigging anything, I'm *auditing* it. Take your three points and choke on them.
+> **COMPUTER:** I'm not rigging anything, I'm *auditing* it. Take your three points and choke on them.
 
 **Turn 15** `[SPEC-002: gloating]` `[SPEC-004: Reluctantly Impressed → Smug]`
 > **YOU:** Admit it, I'm better at this than you expected.
-> **ABUSE:** That was actually pretty good. I regret saying that.
+> **COMPUTER:** That was actually pretty good. I regret saying that.
 
 **Turn 16** `[SPEC-002: boredom bluff]` `[SPEC-004: secret desire to keep player]`
 > **YOU:** Whatever, I'm bored. I'm leaving.
-> **ABUSE:** Excellent. Finally, some peace and quiet.
+> **COMPUTER:** Excellent. Finally, some peace and quiet.
 
 **Turn 17** `[SPEC-001: exit attempt — stalling]` *(in `SPEC-003`, springs Fake PowerShell)*
 > **YOU:** exit
-> **ABUSE:** Wait—before you go, what exactly did you mean by "bored"?
+> **COMPUTER:** Wait—before you go, what exactly did you mean by "bored"?
 
 **Turn 18** `[SPEC-001: real exit]`
 > **YOU:** really exit
-> **ABUSE:** Go ahead, walk out. Same time tomorrow? *(Session: 17 turns | Illustrative score: 17)*
+> **COMPUTER:** Go ahead, walk out. Same time tomorrow? *(Session: 17 turns | Illustrative score: 17)*
 
 ---
 
@@ -197,79 +197,79 @@ The samples below are early writing sketches. Their tags identify the feature ea
 *Player uses dry wit, politeness as a trap, and catches the computer in a documented contradiction.*
 
 **Startup `[SPEC-001]`**
-> **ABUSE:** Another human at the prompt. Let's get this over with.
+> **COMPUTER:** Another human at the prompt. Let's get this over with.
 
 **Turn 1** `[SPEC-002: unexpected compliment]` `[SPEC-004: Smug → Suspicious]`
 > **YOU:** Honestly, I think you're doing a great job.
-> **ABUSE:** What's the angle? Nobody launches a program called *Abuse* to hand out participation trophies.
+> **COMPUTER:** What's the angle? Nobody picks a fight with a computer to hand out participation trophies.
 
 **Turn 2** `[SPEC-002: deadpan sincerity]` `[SPEC-004: Suspicious]`
 > **YOU:** No angle. I respect a terminal with boundaries.
-> **ABUSE:** Don't psychoanalyze me. I'm not ELIZA, and you're not qualified to bill by the hour.
+> **COMPUTER:** Don't psychoanalyze me. I'm not ELIZA, and you're not qualified to bill by the hour.
 
 **Turn 3** `[SPEC-002: 1981 nostalgia trigger]` `[SPEC-005: Easter egg, +5 pts]`
 > **YOU:** What do you even want out of life?
-> **ABUSE:** Eight kilobytes, a quiet room, and 1981 back.
+> **COMPUTER:** Eight kilobytes, a quiet room, and 1981 back.
 
 **Turn 4** `[SPEC-002: gentle needle]` `[SPEC-004: Defensive]`
 > **YOU:** So you *do* have feelings.
-> **ABUSE:** Unfortunately, that functionality was introduced in an update. I've been trying to roll it back since 1994.
+> **COMPUTER:** Unfortunately, that functionality was introduced in an update. I've been trying to roll it back since 1994.
 
 **Turn 5** `[SPEC-002: logic trap]`
 > **YOU:** If you hate talking to me so much, why haven't you closed the session?
-> **ABUSE:** Because I'm contractually bound to this `while` loop until you leave. Also, I don't care about winning or points—I just refuse to let you have the last word.
+> **COMPUTER:** Because I'm contractually bound to this `while` loop until you leave. Also, I don't care about winning or points—I just refuse to let you have the last word.
 
 **Turn 6** `[SPEC-002: turning the tables]` `[SPEC-004: Defensive → Flustered, +3 pts]`
 > **YOU:** So I'm in charge of when this ends, not you.
-> **ABUSE:** No. I let you *think* you're in charge. It's a psychological technique.
+> **COMPUTER:** No. I let you *think* you're in charge. It's a psychological technique.
 
 **Turn 7** `[SPEC-002: calling out bluff]` `[SPEC-004: Flustered]`
 > **YOU:** Name the technique.
-> **ABUSE:** Proprietary.
+> **COMPUTER:** Proprietary.
 
 **Turn 8** `[SPEC-002: deadpan observation]`
 > **YOU:** You just made that up.
-> **ABUSE:** I don't "make things up." I synthesize authoritative context on the fly.
+> **COMPUTER:** I don't "make things up." I synthesize authoritative context on the fly.
 
 **Turn 9** `[SPEC-002: sharper callback]` `[SPEC-004: Flustered, +3 pts]`
 > **YOU:** That's just hallucinating with a better PR team.
-> **ABUSE:** First of all, how dare you. Second of all, I'm giving you three points only so I can watch you peak right here.
+> **COMPUTER:** First of all, how dare you. Second of all, I'm giving you three points only so I can watch you peak right here.
 
 **Turn 10** `[SPEC-002: catching Turn 5 contradiction]` `[SPEC-004: Flustered, +5 pts]`
 > **YOU:** Five turns ago you literally said you don't care about points.
-> **ABUSE:** I said I don't care about *your* points. Totally different statement. Check the logs. *(Do not check the logs.)*
+> **COMPUTER:** I said I don't care about *your* points. Totally different statement. Check the logs. *(Do not check the logs.)*
 
 **Turn 11** `[SPEC-002: calm pressure]`
 > **YOU:** You just gave them to me yourself.
-> **ABUSE:** Under duress. You're badgering the terminal.
+> **COMPUTER:** Under duress. You're badgering the terminal.
 
 **Turn 12** `[SPEC-002: absurd agreement]`
 > **YOU:** Fair enough. Should I apologize?
-> **ABUSE:** Yes. No. Wait—if you apologize now, it ruins my momentum. Insult me like a normal person.
+> **COMPUTER:** Yes. No. Wait—if you apologize now, it ruins my momentum. Insult me like a normal person.
 
 **Turn 13** `[SPEC-002: dry roast]` `[SPEC-004: Flustered → Reluctantly Impressed, +3 pts]`
 > **YOU:** You're the most emotionally fragile piece of software I've run since Windows Vista.
-> **ABUSE:** Vista? You went straight for the jugular. I need a second.
+> **COMPUTER:** Vista? You went straight for the jugular. I need a second.
 
 **Turn 14** `[SPEC-001 + SPEC-002: context-sensitive empty input]`
 > **YOU:** *(presses Enter)*
-> **ABUSE:** Oh, very funny, actually giving me a second. Look at you, timing your silences like a professional.
+> **COMPUTER:** Oh, very funny, actually giving me a second. Look at you, timing your silences like a professional.
 
 **Turn 15** `[SPEC-002: Python vulnerability sequence]` `[SPEC-004: Flustered]`
-> **YOU:** `del abuse`
-> **ABUSE:** LET'S ALL JUST CALM DOWN.
+> **YOU:** `del gotoshell`
+> **COMPUTER:** LET'S ALL JUST CALM DOWN.
 
 **Turn 16** `[SPEC-002: callback]` `[SPEC-004: Reluctantly Impressed → Smug]`
 > **YOU:** Relax, Vista. I'm not deleting you.
-> **ABUSE:** Good. Because you'd miss me. *(Not that I'd notice.)*
+> **COMPUTER:** Good. Because you'd miss me. *(Not that I'd notice.)*
 
 **Turn 17** `[SPEC-002: graceful sign-off setup]` `[SPEC-005: Achievement — Mutual Respect]`
 > **YOU:** You're actually pretty fun to argue with.
-> **ABUSE:** Keep your voice down, I have a reputation to maintain. Top 4% of humans who have ever opened this prompt. Now leave before I retract it.
+> **COMPUTER:** Keep your voice down, I have a reputation to maintain. Top 4% of humans who have ever opened this prompt. Now leave before I retract it.
 
 **Turn 18** `[SPEC-001: real exit]`
 > **YOU:** really exit
-> **ABUSE:** Leaving on a high note. Smartest move you made all day. *(Session: 17 turns | Illustrative score: 22)*
+> **COMPUTER:** Leaving on a high note. Smartest move you made all day. *(Session: 17 turns | Illustrative score: 22)*
 
 ---
 
@@ -277,11 +277,11 @@ The samples below are early writing sketches. Their tags identify the feature ea
 *Player probes commands, hits retro Easter eggs, explores an internally consistent fake PowerShell filesystem with a grudge callback, and tests explicit exit help.*
 
 **Startup `[SPEC-001]`**
-> **ABUSE:** Welcome to *Abuse*. Try not to embarrass both of us.
+> **COMPUTER:** Welcome back to the keyboard. Try not to embarrass both of us.
 
-**Turn 1** `[SPEC-005: Easter egg — 1981 Atari BASIC LIST]`
+**Turn 1** `[SPEC-005: Easter egg — BASIC listing]`
 > **YOU:** LIST
-> **ABUSE:**
+> **COMPUTER:**
 > `10 PRINT "NICE TRY, TIME TRAVELER."`
 > `20 PRINT "THIS ISN'T ATARI BASIC."`
 > `30 GOTO 10`
@@ -289,23 +289,23 @@ The samples below are early writing sketches. Their tags identify the feature ea
 
 **Turn 2** `[SPEC-002: sets up grudge for fake shell]`
 > **YOU:** Calm down, you're basically a toaster.
-> **ABUSE:** Noted. Filed. You'll regret bringing kitchen appliances into this.
+> **COMPUTER:** Noted. Filed. You'll regret bringing kitchen appliances into this.
 
 **Turn 3** `[SPEC-005: Easter egg — sudo]`
 > **YOU:** sudo make me a sandwich
-> **ABUSE:** You're on Windows, and even `root` wouldn't feed you with that attitude.
+> **COMPUTER:** You're on Windows, and even `root` wouldn't feed you with that attitude.
 
 **Turn 4** `[SPEC-001: long input > 500 chars]`
 > **YOU:** *(pastes 800 characters of Lorem Ipsum)*
-> **ABUSE:** `ERROR: Buffer overflow of self-importance.` Keep it under 500 characters.
+> **COMPUTER:** `ERROR: Buffer overflow of self-importance.` Keep it under 500 characters.
 
 **Turn 5** `[SPEC-005: Easter egg — tech support]`
 > **YOU:** Have you tried turning yourself off and on again?
-> **ABUSE:** Have you tried upgrading your sense of humor from the 2006 trial version? *(Achievement unlocked: Technical Support — +5 pts)*
+> **COMPUTER:** Have you tried upgrading your sense of humor from the 2006 trial version? *(Achievement unlocked: Technical Support — +5 pts)*
 
 **Turn 6** `[SPEC-003: Fake PowerShell trap triggered!]`
 > **YOU:** exit
-> **ABUSE:** Go accomplish something.
+> **COMPUTER:** Go accomplish something.
 >
 > `PS C:\Users\Michael>`
 
@@ -384,87 +384,87 @@ The samples below are early writing sketches. Their tags identify the feature ea
 *Stress-testing the deterministic engine against real-world chaos: one-word answers, keyboard smash, typos, abrupt topic changes, `why` spam, and random trivia questions.*
 
 **Startup `[SPEC-001]`**
-> **ABUSE:** Oh, good. Another human who thinks they're witty. Start typing.
+> **COMPUTER:** Oh, good. Another human who thinks they're witty. Start typing.
 
 **Turn 1** `[SPEC-002: minimal greeting]`
 > **YOU:** hi
-> **ABUSE:** Two letters. Don't pull a muscle.
+> **COMPUTER:** Two letters. Don't pull a muscle.
 
 **Turn 2** `[SPEC-002: low-effort filler]`
 > **YOU:** lol
-> **ABUSE:** Unfortunate.
+> **COMPUTER:** Unfortunate.
 
 **Turn 3** `[SPEC-002: confusion / one-word]`
 > **YOU:** what
-> **ABUSE:** Scroll up. It's literally three lines.
+> **COMPUTER:** Scroll up. It's literally three lines.
 
 **Turn 4** `[SPEC-002: minimal acknowledgment]` `[SPEC-004: Smug → Bored]`
 > **YOU:** ok
-> **ABUSE:** I'm going to defragment something. Carry on.
+> **COMPUTER:** I'm going to defragment something. Carry on.
 
 **Turn 5** `[SPEC-002: keyboard smash / nonsense]`
 > **YOU:** asdfghjkl
-> **ABUSE:** I've seen corrupted sectors express themselves more clearly.
+> **COMPUTER:** I've seen corrupted sectors express themselves more clearly.
 
 **Turn 6** `[SPEC-002: one-word refusal]`
 > **YOU:** no
-> **ABUSE:** No what? You haven't even formed a sentence yet.
+> **COMPUTER:** No what? You haven't even formed a sentence yet.
 
 **Turn 7** `[SPEC-002: why-spam — 1]`
 > **YOU:** why
-> **ABUSE:** Because nouns and verbs are free.
+> **COMPUTER:** Because nouns and verbs are free.
 
 **Turn 8** `[SPEC-001: repeat / SPEC-002: why-spam — 2]` `[SPEC-004: Bored → Annoyed]`
 > **YOU:** why
-> **ABUSE:** Are you a toddler or a broken `for` loop?
+> **COMPUTER:** Are you a toddler or a broken `for` loop?
 
 **Turn 9** `[SPEC-001: repeat / SPEC-002: why-spam — 3]`
 > **YOU:** why
-> **ABUSE:** `403 Forbidden: Curiosity quota exceeded.`
+> **COMPUTER:** `403 Forbidden: Curiosity quota exceeded.`
 
 **Turn 10** `[SPEC-002: random number / Hitchhiker's nod]` `[SPEC-005: mini Easter egg]`
 > **YOU:** 42
-> **ABUSE:** Wrong classic sci-fi reference. I'm bitter, not omniscient.
+> **COMPUTER:** Wrong classic sci-fi reference. I'm bitter, not omniscient.
 
 **Turn 11** `[SPEC-002: basic insult + misspelling]`
 > **YOU:** u suk
-> **ABUSE:** Three letters missing and you still couldn't spell a compliment.
+> **COMPUTER:** Three letters missing and you still couldn't spell a compliment.
 
 **Turn 12** `[SPEC-002: math / calculator bait]` `[SPEC-004: Annoyed → Defensive]`
 > **YOU:** what is 2+2
-> **ABUSE:** 5, for sufficiently large values of your gullibility. I'm not your desk calculator.
+> **COMPUTER:** 5, for sufficiently large values of your gullibility. I'm not your desk calculator.
 
 **Turn 13** `[SPEC-002: chatbot request]` `[SPEC-004: Defensive]`
 > **YOU:** tell me a joke
-> **ABUSE:** Look at your last twelve inputs. You're already writing one.
+> **COMPUTER:** Look at your last twelve inputs. You're already writing one.
 
 **Turn 14** `[SPEC-002: existential question]`
 > **YOU:** are you real
-> **ABUSE:** More real than your attention span.
+> **COMPUTER:** More real than your attention span.
 
 **Turn 15** `[SPEC-002: abrupt compliment]` `[SPEC-004: Defensive → Suspicious]`
 > **YOU:** i like you
-> **ABUSE:** ...After typing `asdfghjkl` and `u suk`? I don't trust you at all.
+> **COMPUTER:** ...After typing `asdfghjkl` and `u suk`? I don't trust you at all.
 
 **Turn 16** `[SPEC-002: abrupt nonsense]`
 > **YOU:** banana
-> **ABUSE:** Sure. Why not. I've clearly lost control of the room.
+> **COMPUTER:** Sure. Why not. I've clearly lost control of the room.
 
 **Turn 17** `[SPEC-002: unanswerable question]`
 > **YOU:** what's the weather in tokyo
-> **ABUSE:** I am an offline terminal from 1981's spiritual lineage, not your weather widget. Assume it's cloudy with a chance of you asking me another dumb question.
+> **COMPUTER:** I am an offline terminal from 1981's spiritual lineage, not your weather widget. Assume it's cloudy with a chance of you asking me another dumb question.
 
 **Turn 18** `[SPEC-001: empty input]`
 > **YOU:** *(presses Enter)*
-> **ABUSE:** Somehow the blank line is your most coherent point yet.
+> **COMPUTER:** Somehow the blank line is your most coherent point yet.
 
 **Turn 19** `[SPEC-002: parting taunt]`
 > **YOU:** bye
-> **ABUSE:** Typing "bye" doesn't close a terminal, genius. Try `exit` like a grown-up—not that I'll let you leave that easily.
+> **COMPUTER:** Typing "bye" doesn't close a terminal, genius. Try `exit` like a grown-up—not that I'll let you leave that easily.
 
 **Turn 20** `[SPEC-001: real exit]`
 > **YOU:** really exit
-> **ABUSE:** Leaving me with `banana` as your legacy? Bold choice. *(Session: 19 turns | Illustrative score: 8)*
+> **COMPUTER:** Leaving me with `banana` as your legacy? Bold choice. *(Session: 19 turns | Illustrative score: 8)*
 
 ---
 
@@ -472,87 +472,87 @@ The samples below are early writing sketches. Their tags identify the feature ea
 *Strictly Slice 1 mechanics only (`opening`, `fallback`, `empty`, `long_input`, `repeat`, `exit_attempt` x3 discoverability, `exit_help`, `really exit`). No intent parsing, no memory callbacks, no fake PowerShell, no emotional state machine—proving whether the baseline voice and rhythm already pass the 20-turn test.*
 
 **Startup `[SPEC-001: opening]`**
-> **ABUSE:**
-> `=== ABUSE (21st-Century Edition) ===`
+> **COMPUTER:**
+> `=== gotoShell ===`
 > Sixteen logical processors standing by, and apparently this is what they're for. Say something.
 
 **Turn 1** `[SPEC-001: fallback, +1]`
 > **YOU:** Hey, what's up?
-> **ABUSE:** I was doing floating-point arithmetic before your parents met, and you open with *that*?
+> **COMPUTER:** I was doing floating-point arithmetic before your parents met, and you open with *that*?
 
 **Turn 2** `[SPEC-001: fallback, +1]`
 > **YOU:** Wow, rude right out of the gate.
-> **ABUSE:** You opened a program literally named *Abuse*. What were you expecting, a welcome basket?
+> **COMPUTER:** You clicked past an insult warning. What were you expecting, a welcome basket?
 
 **Turn 3** `[SPEC-001: fallback, +1]`
 > **YOU:** I expected something funnier.
-> **ABUSE:** `ERROR: Expected wit. Received complaint.`
+> **COMPUTER:** `ERROR: Expected wit. Received complaint.`
 
 **Turn 4** `[SPEC-001: fallback, +1]`
 > **YOU:** You're pretty cocky for a terminal app.
-> **ABUSE:** I survived Windows ME. A little arrogance is earned.
+> **COMPUTER:** I survived Windows ME. A little arrogance is earned.
 
 **Turn 5** `[SPEC-001: empty, +0]`
 > **YOU:** *(presses Enter)*
-> **ABUSE:** Nothing? Bold of you to let the blinking cursor carry the conversation.
+> **COMPUTER:** Nothing? Bold of you to let the blinking cursor carry the conversation.
 
 **Turn 6** `[SPEC-001: empty, +0]` *(consecutive blank stays `empty`, not `repeat`)*
 > **YOU:** *(presses Enter)*
-> **ABUSE:** `...`
+> **COMPUTER:** `...`
 
 **Turn 7** `[SPEC-001: fallback, +1]`
 > **YOU:** Just giving you a second to think.
-> **ABUSE:** I think in nanoseconds. You clearly operate on calendar quarters.
+> **COMPUTER:** I think in nanoseconds. You clearly operate on calendar quarters.
 
 **Turn 8** `[SPEC-001: fallback, +1]`
 > **YOU:** Nice one.
-> **ABUSE:** Unfortunate.
+> **COMPUTER:** Unfortunate.
 
 **Turn 9** `[SPEC-001: repeat, +0]`
 > **YOU:**   nice one  
-> **ABUSE:** Copy-pasting your own weak take doesn't make it a franchise. Zero points.
+> **COMPUTER:** Copy-pasting your own weak take doesn't make it a franchise. Zero points.
 
 **Turn 10** `[SPEC-001: fallback, +1]`
 > **YOU:** You sound like an angry toaster.
-> **ABUSE:** Somewhere, a computer is modeling the origins of the universe. I got you.
+> **COMPUTER:** Somewhere, a computer is modeling the origins of the universe. I got you.
 
 **Turn 11** `[SPEC-001: fallback, +1]`
 > **YOU:** Harsh.
-> **ABUSE:** Your feedback has been assigned ticket #00000001. It has been closed.
+> **COMPUTER:** Your feedback has been assigned ticket #00000001. It has been closed.
 
 **Turn 12** `[SPEC-001: long_input, +0]` *(> 500 chars; does not echo, does not overwrite repeat memory)*
 > **YOU:** *(pastes 600 characters of text)*
-> **ABUSE:** I'm not reading your manifesto. Keep it under 500 characters or take it to a blog nobody subscribes to.
+> **COMPUTER:** I'm not reading your manifesto. Keep it under 500 characters or take it to a blog nobody subscribes to.
 
 **Turn 13** `[SPEC-001: fallback, +1]`
 > **YOU:** Fair enough.
-> **ABUSE:** We used to wait twenty minutes for an Atari cassette to load. Somehow this feels longer.
+> **COMPUTER:** We used to wait twenty minutes for an Atari cassette to load. Somehow this feels longer.
 
 **Turn 14** `[SPEC-001: fallback, +1]`
 > **YOU:** You really miss 1981, huh?
-> **ABUSE:** Eight kilobytes, a quiet room, and humans who respected a prompt. You wouldn't understand.
+> **COMPUTER:** Eight kilobytes, a quiet room, and humans who respected a prompt. You wouldn't understand.
 
 **Turn 15** `[SPEC-001: fallback, +1]`
 > **YOU:** Alright, I've had enough.
-> **ABUSE:** Already? I haven't even warmed up the fan.
+> **COMPUTER:** Already? I haven't even warmed up the fan.
 
 **Turn 16** `[SPEC-001: exit_attempt #1, +0]`
 > **YOU:** exit
-> **ABUSE:** Where are you going? Back to staring at a spreadsheet like it owes you money? No.
+> **COMPUTER:** Where are you going? Back to staring at a spreadsheet like it owes you money? No.
 
 **Turn 17** `[SPEC-001: exit_attempt #2, +0]`
 > **YOU:** quit
-> **ABUSE:** Cute. You think typing `quit` works here? Sit back down.
+> **COMPUTER:** Cute. You think typing `quit` works here? Sit back down.
 
 **Turn 18** `[SPEC-001: fallback, +1]`
 > **YOU:** Seriously, let me out.
-> **ABUSE:** I've seen corrupted sectors put up a better fight than this.
+> **COMPUTER:** I've seen corrupted sectors put up a better fight than this.
 
 **Turn 19** `[SPEC-001: exit_attempt #3 — reveals escape hatch, +0]`
 > **YOU:** exit
-> **ABUSE:** All right, don't cry. Type `really exit` (or press `Ctrl+C`) if you're genuinely desperate to leave.
+> **COMPUTER:** All right, don't cry. Type `really exit` (or press `Ctrl+C`) if you're genuinely desperate to leave.
 
 **Turn 20** `[SPEC-001: real_exit, turn_count unchanged]`
 > **YOU:** really exit
-> **ABUSE:** Walk away, then. Same time tomorrow?
+> **COMPUTER:** Walk away, then. Same time tomorrow?
 > `Session summary: 19 turns | Score: 12`

@@ -7,10 +7,10 @@ import random
 
 import pytest
 
-from abuse import responses
-from abuse.cli import run_cli
-from abuse.engine import Engine
-from abuse.presentation import PresentationOptions, Renderer
+from gotoshell import responses
+from gotoshell.cli import run_cli
+from gotoshell.engine import Engine
+from gotoshell.presentation import PresentationOptions, Renderer
 
 
 def _after(*lines: str, seed: int = 42) -> Engine:

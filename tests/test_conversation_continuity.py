@@ -4,7 +4,7 @@ import random
 
 import pytest
 
-from abuse import Engine, responses
+from gotoshell import Engine, responses
 
 
 def after(*lines: str, seed: int = 42) -> Engine:

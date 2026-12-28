@@ -8,10 +8,10 @@ from copy import deepcopy
 
 import pytest
 
-from abuse import fake_shell, shell_input
-from abuse.cli import run_cli
-from abuse.engine import MAX_INPUT_LENGTH, Engine
-from abuse.shell_input import CompletionCycle
+from gotoshell import fake_shell, shell_input
+from gotoshell.cli import run_cli
+from gotoshell.engine import MAX_INPUT_LENGTH, Engine
+from gotoshell.shell_input import CompletionCycle
 
 
 def shell(*setup: str) -> Engine:

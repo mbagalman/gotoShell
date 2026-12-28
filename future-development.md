@@ -1,8 +1,47 @@
-# Future development
+# gotoShell future development
 
 **Idea list for review · v0.7.1 baseline**
 
 The [retro display draft](./specs/008-retro-display.md) takes the blue-and-white idea into review. Keep its visual comparison separate from the [comedy playtest](./specs/007-comedy-and-playtesting.md). The current switches are in the [README](./README.md#pick-your-presentation).
+
+## Release plan
+
+Keep **gotoShell** free while we learn whether people replay it. Use `gotoshell` for the Python distribution, package and command. Before the first public package release, recheck registry availability, review potential naming conflicts and document licensing for code and dialogue.
+
+| Channel | First release | Check before launch |
+| --- | --- | --- |
+| GitHub | Source, issue tracker, tagged releases and install instructions | Test a clean checkout and link directly to playable builds. |
+| PyPI | Offline CLI from the same release tag | Check the distribution name again, install the wheel in a clean environment and run both launchers. |
+| itch.io | Playable browser game with optional tips and a downloadable build | Try the Python engine in a browser worker. Check load time, keyboard focus, phone input, screen readers and a visible Quit control. Verify the fake shell stays inside the game. |
+| Optional website | Reuse the browser build if players want a direct link | Keep the game local. Check that typed text never leaves the game and test on mobile before promoting it. |
+
+### Advertising experiment
+
+Start ad-free. If the website attracts repeat visits, test one clearly labeled static sponsor placement on the landing page. Choose the sponsor before play begins. Keep third-party scripts out of the game and offline builds ad-free.
+
+When the player mentions the disclosed sponsor by name or asks who sponsors the game, let the current character answer in its own voice. Match the name and approved aliases locally. A generic product mention such as “my keyboard broke” should get ordinary dialogue. Player input must never select or refresh an ad, trigger a tracking request or reach a sponsor. Support and real exit requests always take precedence.
+
+The [comedy notebook](./docs/comedy-notebook.md) keeps the sponsor exchanges, alternate takes, subscription jokes and title ideas together. Here's the preferred take for the fictional sponsor, in response to “Are you really being sponsored by Acme Keyboards?”
+
+> **Home computer:** I would tell you that their E key sticks, but Acme Keyboards pays the bills. Their products are absolutely eeeeeexcellent.
+>
+> **Corporate mainframe:** Yes. Acme Keyboards sponsors this department. Your question has been forwarded to Legal, along with the six extra E's.
+
+For a real campaign, agree on the jokes with the sponsor before release. Test the same prompts with sponsorship disabled or expired, with an unrelated brand, and alongside a request for help or an immediate exit. None should produce a sponsor line.
+
+Compare revenue per 1,000 visits, the fraction of visitors who start a game and voluntary replay rates against an ad-free baseline. Count aggregate events only, with no transcript or persistent player identifier. Drop the placement if fewer visitors play or replay and the revenue cannot justify the loss.
+
+### Personality development
+
+1. Give the current computer a longer memory. If a player challenges its impartiality and later asks for the score, let it produce a signed ruling from itself. Store a flag, never the player's words. Test the callback once per session and verify that a new game resets it.
+2. Prototype a second voice, a corporate mainframe that demands paperwork for every emotion. Write ten exchanges, a running joke and two endings before generalizing the engine. Keep safety, exit handling and controls shared across voices.
+3. Give playtesters both voices in alternating order. See whether they can identify each machine from unlabeled lines, name a moment worth repeating and discover a different ending on their own.
+
+| Player | Current computer | Corporate mainframe |
+| --- | --- | --- |
+| Did you miss me? | Your key was sticking. I noticed when it stopped. | Your absence was approved for three days. It has been four. |
+| Can we be friends? | I suppose I could stop clearing your chair. | You already listed me as your emergency contact. |
+| I quit. | Fine. Leave the cursor blinking. | Your resignation was received. Who should I put down as my next of kin? |
 
 ## 1. Blue and white, like a home computer
 
@@ -11,12 +50,12 @@ The [retro display draft](./specs/008-retro-display.md) takes the blue-and-white
 **First visual experiment.** Try a deep blue field with warm white lettering and a simple monospaced prompt. Aim for the feeling of waiting at a home computer in 1981. Keep the game's own title, dialogue, shell and exit controls. These are proposed colors, with no claim of historical color accuracy.
 
 ```text
-ABUSE (21st-Century Edition)
-Inspired by Don't Ask Software (1981)
+gotoShell
+PERSONALITY TEST     FAILED
 A joke program. Expect insults.
 
 MEMORY TEST     PASSED
-SPEECH TEST     S.A.M. HAS THE NIGHT OFF
+SPEECH TEST     REFUSES TO COMMENT
 HUMILITY        DEVICE NOT FOUND
 READY
 
@@ -61,7 +100,7 @@ If palettes ever become a CLI feature, make selection explicit and preserve `--p
 | Standalone Windows build | Produce a local test build and run it on a clean Windows account without Python. Check launch, Ctrl+C, console restoration, offline operation, redistribution notices and uninstall. | A first-time player can start and leave without troubleshooting or administrator rights. |
 | A second interface | Prototype the existing engine behind an accessible, keyboard-first window only if terminal setup proves a barrier. | It preserves the shell joke, ordinary text selection, plain mode and immediate exit. |
 
-Keep sound and speech experiments parked. The S.A.M. diagnostic already carries the reference silently. Revisit audio only if players ask for it, with explicit opt-in, original material and full text equivalents.
+Keep sound and speech experiments parked. Revisit audio only if players ask for it, with explicit opt-in, original material and full text equivalents.
 
 ## 3. Proposed v1.0 readiness review
 

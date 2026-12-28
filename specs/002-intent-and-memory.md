@@ -8,7 +8,7 @@
 
 ## 1. Intent
 
-Turn *Abuse* from an obnoxious random-insult dispenser into a computer that **listens, remembers grudges, escalates when poked, and reacts to how you argue**—all while staying local, deterministic, offline, and lightweight (Python standard library + `pytest`).
+Turn the game from an obnoxious random-insult dispenser into a computer that **listens, remembers grudges, escalates when poked, and reacts to how you argue**—all while staying local, deterministic, offline, and lightweight (Python standard library + `pytest`).
 
 ---
 
@@ -34,7 +34,7 @@ Situational jokes (e.g., *"Eight kilobytes..."*, *"I survived Windows ME"*, *"No
 | :--- | :--- | :--- |
 | `intent_appliance` | `toaster`, `calculator`, `printer`, `microwave` | Appliance-specific insult + thematic grudge escalation |
 | `intent_nostalgia` | `atari`, `1981`, `basic`, `cassette`, `vista`, `windows me` | Romanticizing 1981 or recoiling at Vista (`last_bot_cue="need_a_second"`) |
-| `intent_ai_tech` | `python`, `script`, `if statement`, `chatbot`, `ai`, `del abuse` | Fragile insecurity & defensiveness |
+| `intent_ai_tech` | `python`, `script`, `if statement`, `chatbot`, `ai`, `del gotoshell` | Fragile insecurity & defensiveness |
 | `intent_unplug` | `unplug you`, `turn you off`, `shut you down`, `delete you` | Dry reverse-psychology |
 | `intent_insult` | `stupid`, `idiot`, `dumb`, `you suck`, `obsolete`, `not funny`, `not smart`, `funny looking` | Survivalist pride & sharp counter-jabs |
 | `intent_compliment` | `you're funny`, `good job`, `i like you`, `nice one`, `you're smart` | Instant suspicion |

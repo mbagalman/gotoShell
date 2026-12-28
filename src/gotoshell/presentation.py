@@ -15,16 +15,16 @@ from copy import copy
 from dataclasses import dataclass
 from typing import TYPE_CHECKING, TextIO
 
-from abuse import responses
+from gotoshell import responses
 
 if TYPE_CHECKING:
-    from abuse.engine import TurnResult
+    from gotoshell.engine import TurnResult
 
 ANSI_CYAN = "\x1b[36m"
 ANSI_YELLOW = "\x1b[33m"
 ANSI_RESET = "\x1b[0m"
 
-VINTAGE_TITLE = "ABUSE (21st-Century Edition)"
+VINTAGE_TITLE = "gotoShell"
 DIAGNOSTICS = (
     "TACT            0 BYTES FREE",
     "PATIENCE        2 BYTES FREE",
@@ -34,11 +34,11 @@ DIAGNOSTICS = (
 )
 VINTAGE_BANNER = (
     f"{VINTAGE_TITLE}\n"
-    "Inspired by Don't Ask Software (1981)\n"
+    "PERSONALITY TEST     FAILED\n"
     "A joke program. Expect insults.\n"
     "\n"
     "MEMORY TEST     PASSED\n"
-    "SPEECH TEST     S.A.M. HAS THE NIGHT OFF\n"
+    "SPEECH TEST     REFUSES TO COMMENT\n"
     "{diagnostic}\n"
     "READY\n"
     "\n"
@@ -61,7 +61,7 @@ PAUSE_SECONDS: dict[str, float] = {
 }
 
 USAGE_TEXT = (
-    "Usage: abuse [--plain | --retro] [--instant] [--no-color] [--help]\n"
+    "Usage: gotoshell [--plain | --retro] [--instant] [--no-color] [--help]\n"
     "\n"
     "Options:\n"
     "  --plain     Use the default instant, unstyled transcript (always wins)\n"
@@ -105,7 +105,7 @@ class PresentationOptions:
 def parse_args(
     argv: Sequence[str],
 ) -> tuple[PresentationOptions | None, int | None, str]:
-    """Parse CLI arguments for `abuse` and `python -m abuse`.
+    """Parse CLI arguments for `gotoshell` and `python -m gotoshell`.
 
     Returns (options, exit_code, message):
     - On `--help`: (None, 0, USAGE_TEXT)
@@ -130,7 +130,7 @@ def parse_args(
             no_color = True
         else:
             brief = (
-                "Usage: abuse [--plain | --retro] [--instant] [--no-color] [--help]\n"
+                "Usage: gotoshell [--plain | --retro] [--instant] [--no-color] [--help]\n"
             )
             label = arg if arg.isprintable() else ascii(arg)
             return None, 2, f"Unknown option: {label}\n{brief}"

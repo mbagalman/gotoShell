@@ -1,4 +1,4 @@
-"""CLI entry point for `abuse` and `python -m abuse`."""
+"""CLI entry point for `gotoshell` and `python -m gotoshell`."""
 
 from __future__ import annotations
 
@@ -6,8 +6,8 @@ import sys
 from collections.abc import Sequence
 from typing import TextIO
 
-from abuse import presentation
-from abuse.cli import run_cli
+from gotoshell import presentation
+from gotoshell.cli import run_cli
 
 
 def main(

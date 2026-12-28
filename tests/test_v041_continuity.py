@@ -4,8 +4,8 @@ import random
 
 import pytest
 
-from abuse import Engine, responses
-from abuse.engine import MAX_INPUT_LENGTH
+from gotoshell import Engine, responses
+from gotoshell.engine import MAX_INPUT_LENGTH
 
 
 def play(*lines: str, seed: int = 0) -> Engine:

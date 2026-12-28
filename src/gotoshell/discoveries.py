@@ -12,7 +12,7 @@ from enum import StrEnum
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
-    from abuse.engine import SessionState
+    from gotoshell.engine import SessionState
 
 
 class Achievement(StrEnum):

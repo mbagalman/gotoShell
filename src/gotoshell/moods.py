@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
-    from abuse.engine import SessionState
+    from gotoshell.engine import SessionState
 
 _BRIEF = {"Bored", "Reluctantly impressed"}
 _LOW_EFFORT = {"empty", "repeat", "obs_gibberish", "obs_low_effort"}

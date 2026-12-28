@@ -6,8 +6,8 @@ import random
 
 import pytest
 
-from abuse import discoveries, fake_shell, responses
-from abuse.engine import Engine
+from gotoshell import discoveries, fake_shell, responses
+from gotoshell.engine import Engine
 
 
 def _after(*lines: str, seed: int = 42) -> Engine:
